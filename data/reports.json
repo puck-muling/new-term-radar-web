@@ -1,5 +1,918 @@
 [
   {
+    "id": "2026-11-30_morning",
+    "date": "2026-11-30",
+    "slot": "morning",
+    "label": "2026-11-30 早场 (10:00)",
+    "breakouts": 15,
+    "new_breakouts": 5,
+    "leads": 33,
+    "max_velocity": 2333,
+    "max_velocity_repo": "Marvisak/VIctory",
+    "repos": [
+      {
+        "repo": "trustno1-coder/VIctory-NVIDIA",
+        "owner": "trustno1-coder",
+        "name": "VIctory-NVIDIA",
+        "stars": 9508,
+        "velocity": 2319,
+        "delta": 4563,
+        "age_days": 4.1,
+        "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps o",
+        "new": false,
+        "zh_description": "VIctory（Xbox Series 兼容层），针对 NVIDIA RTX 显卡优化：Series X 可在 2560x1440 分辨率下开启 DLSS，帧率约 26–30 fps",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "Marvisak/VIctory",
+        "owner": "Marvisak",
+        "name": "VIctory",
+        "stars": 14406,
+        "velocity": 2333,
+        "delta": 449,
+        "age_days": 6.2,
+        "description": "An attempt at running GTA VI on PC",
+        "new": false,
+        "zh_description": "尝试在 PC 上运行 GTA VI",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "Reukix/Reloc",
+        "owner": "Reukix",
+        "name": "Reloc",
+        "stars": 3392,
+        "velocity": 779,
+        "delta": 1339,
+        "age_days": 4.4,
+        "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "new": false,
+        "zh_description": "iOS 外设级定位模拟器（iAP2 / MFi-v3 / NMEA）",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "alesha-pro/llm.asm",
+        "owner": "alesha-pro",
+        "name": "llm.asm",
+        "stars": 3731,
+        "velocity": 782,
+        "delta": 1269,
+        "age_days": 4.8,
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3",
+        "new": false,
+        "zh_description": "Qwen3-0.6B 推理（12 KB）、可裸机启动的操作系统（22 KB），以及从零实现的 Mini-GPT 训练器，配备实时盲文终端界面（3",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      },
+      {
+        "repo": "DeadInternetStudios/100x-engineer-skill",
+        "owner": "DeadInternetStudios",
+        "name": "100x-engineer-skill",
+        "stars": 2333,
+        "velocity": 352,
+        "delta": 1010,
+        "age_days": 6.6,
+        "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+        "new": true,
+        "variants": [
+          "100x engineer skill",
+          "deadinternetstudios 100x engineer skill",
+          "numbers 100x engineer skill"
+        ],
+        "zh_description": "100x 是一款由前 Cursor 工程师打造的技能，可将提示词转化为经过形式化验证、可投入生产的代码",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "agent"
+        ]
+      },
+      {
+        "repo": "nexu-io/opengame",
+        "owner": "nexu-io",
+        "name": "opengame",
+        "stars": 3612,
+        "velocity": 778,
+        "delta": 997,
+        "age_days": 4.6,
+        "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude ",
+        "new": false,
+        "zh_description": "Super Game Agent——面向 AI 智能体的 Unity 与 Unreal，内置 100 多款热门游戏供二次创作。调用 20 多个编程智能体（Claude",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "gary23w/f-ck_data_brokers",
+        "owner": "gary23w",
+        "name": "f-ck_data_brokers",
+        "stars": 2013,
+        "velocity": 603,
+        "delta": 996,
+        "age_days": 3.3,
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
+        "new": true,
+        "variants": [
+          "f ck data brokers",
+          "gary23w f ck data brokers",
+          "garrett f ck data brokers"
+        ],
+        "zh_description": "f*ck_data_brokers.py 是一款免费开源的 Python 脚本，可向数据经纪商发送退出出售及删除数据的请求",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "xcl-dev/xcl",
+        "owner": "xcl-dev",
+        "name": "xcl",
+        "stars": 8877,
+        "velocity": 960,
+        "delta": 104,
+        "age_days": 9.2,
+        "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries",
+        "new": false,
+        "zh_description": "适用于 Windows 的 Xbox Series 兼容层——原生运行主机游戏代码，并重新实现主机系统库",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "4lwayz/portwatch-vi",
+        "owner": "4lwayz",
+        "name": "portwatch-vi",
+        "stars": 7692,
+        "velocity": 948,
+        "delta": 723,
+        "age_days": 8.1,
+        "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "new": false,
+        "zh_description": "GTA VI 能在 PC 上运行了吗？实时追踪社区的重编译与模拟 efforts，每日更新。",
+        "tags": [
+          "全部",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "erkamyaman/rust-anything",
+        "owner": "erkamyaman",
+        "name": "rust-anything",
+        "stars": 11591,
+        "velocity": 854,
+        "delta": 615,
+        "age_days": 13.6,
+        "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript,",
+        "new": false,
+        "zh_description": "用 Rust 逐步重写你的应用，每一步都与原版进行核对。支持 TypeScript、JavaScript，",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "Leaf82770/windows-mica-backdrop-customizer",
+        "owner": "Leaf82770",
+        "name": "windows-mica-backdrop-customizer",
+        "stars": 1846,
+        "velocity": 756,
+        "delta": 746,
+        "age_days": 2.4,
+        "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+        "new": true,
+        "variants": [
+          "windows mica backdrop customizer",
+          "leaf82770 windows mica backdrop customizer"
+        ],
+        "zh_description": "免费的 Windows 11 桌面应用，可为 Win32 应用自定义 Mica、Acrylic 和系统背景效果",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "quartzdev666/windows-pdf-editor",
+        "owner": "quartzdev666",
+        "name": "windows-pdf-editor",
+        "stars": 1811,
+        "velocity": 739,
+        "delta": 705,
+        "age_days": 2.5,
+        "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interfac",
+        "new": false,
+        "zh_description": "免费开源的 Windows PDF 编辑器，通过可视化界面合并、拆分、旋转、裁剪、重新排序和整理 PDF 页面。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "Codelab781/windows-clipboard-sync-manager",
+        "owner": "Codelab781",
+        "name": "windows-clipboard-sync-manager",
+        "stars": 1777,
+        "velocity": 729,
+        "delta": 679,
+        "age_days": 2.4,
+        "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing",
+        "new": true,
+        "variants": [
+          "windows clipboard sync manager",
+          "codelab781 windows clipboard sync manager"
+        ],
+        "zh_description": "免费开源的 Windows 剪贴板管理器，支持跨设备同步、剪贴板历史记录，以及文本、图片和文件共享",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "ui"
+        ]
+      },
+      {
+        "repo": "hollow-445/windows-keyboard-manager",
+        "owner": "hollow-445",
+        "name": "windows-keyboard-manager",
+        "stars": 1709,
+        "velocity": 698,
+        "delta": 592,
+        "age_days": 2.4,
+        "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold act",
+        "new": false,
+        "zh_description": "免费开源的 Windows 键盘重映射软件，支持自定义布局、可编程按键、按键层以及长按与短按功能。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "WhiteBr1ck/agy-powertools",
+        "owner": "WhiteBr1ck",
+        "name": "agy-powertools",
+        "stars": 2856,
+        "velocity": 217,
+        "delta": 690,
+        "age_days": 13.2,
+        "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+        "new": true,
+        "variants": [
+          "agy powertools",
+          "whitebr1ck agy powertools"
+        ],
+        "zh_description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "gigaam v4",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #30"
+        ],
+        "examples": [
+          "ai-sage/GigaAM-v4 (automatic-speech-recognition, ♥92)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "voice",
+        "one_click": null,
+        "zh_examples": [
+          "ai-sage/GigaAM-v4 (automatic-speech-recognition, ♥92)"
+        ]
+      },
+      {
+        "term": "lfm3",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #38"
+        ],
+        "examples": [
+          "LiquidAI/LFM3-1.7B (text-generation, ♥2013)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "LiquidAI/LFM3-1.7B (text-generation, ♥2013)"
+        ]
+      },
+      {
+        "term": "luceloop fast",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #48"
+        ],
+        "examples": [
+          "Lucebox/LuceLoop-26B-Fast-GGUF (text-generation, ♥64)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "Lucebox/LuceLoop-26B-Fast-GGUF (text-generation, ♥64)"
+        ]
+      },
+      {
+        "term": "windows clipboard sync manager",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout Codelab781/windows-clipboard-sync-manager ★1777 (729/day, +679 in a day)"
+        ],
+        "examples": [
+          "Codelab781/windows-clipboard-sync-manager: Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing"
+        ],
+        "variants": [
+          "windows clipboard sync manager",
+          "codelab781 windows clipboard sync manager"
+        ],
+        "posts": [],
+        "repo": "Codelab781/windows-clipboard-sync-manager",
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "Codelab781/windows-clipboard-sync-manager: 免费开源的 Windows 剪贴板管理器，支持跨设备同步、剪贴板历史记录，以及文本、图片和文件共享"
+        ]
+      },
+      {
+        "term": "100x engineer skill",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout DeadInternetStudios/100x-engineer-skill ★2333 (352/day, +1010 in a day)"
+        ],
+        "examples": [
+          "DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
+        ],
+        "variants": [
+          "100x engineer skill",
+          "deadinternetstudios 100x engineer skill",
+          "numbers 100x engineer skill"
+        ],
+        "posts": [],
+        "repo": "DeadInternetStudios/100x-engineer-skill",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "DeadInternetStudios/100x-engineer-skill: 100x 是一款由前 Cursor 工程师打造的技能，可将提示词转化为经过形式化验证、可投入生产的代码"
+        ]
+      },
+      {
+        "term": "f ck data brokers",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout gary23w/f-ck_data_brokers ★2013 (603/day, +996 in a day)"
+        ],
+        "examples": [
+          "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo"
+        ],
+        "variants": [
+          "f ck data brokers",
+          "gary23w f ck data brokers",
+          "garrett f ck data brokers"
+        ],
+        "posts": [],
+        "repo": "gary23w/f-ck_data_brokers",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "gary23w/f-ck_data_brokers: f*ck_data_brokers.py 是一款免费开源的 Python 脚本，可向数据经纪商发送退出出售及删除数据的请求"
+        ]
+      },
+      {
+        "term": "windows mica backdrop customizer",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout Leaf82770/windows-mica-backdrop-customizer ★1846 (756/day, +746 in a day)"
+        ],
+        "examples": [
+          "Leaf82770/windows-mica-backdrop-customizer: Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications."
+        ],
+        "variants": [
+          "windows mica backdrop customizer",
+          "leaf82770 windows mica backdrop customizer"
+        ],
+        "posts": [],
+        "repo": "Leaf82770/windows-mica-backdrop-customizer",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "Leaf82770/windows-mica-backdrop-customizer: 免费的 Windows 11 桌面应用，可为 Win32 应用自定义 Mica、Acrylic 和系统背景效果"
+        ]
+      },
+      {
+        "term": "agy powertools",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout WhiteBr1ck/agy-powertools ★2856 (217/day, +690 in a day)"
+        ],
+        "examples": [
+          "WhiteBr1ck/agy-powertools: Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板"
+        ],
+        "variants": [
+          "agy powertools",
+          "whitebr1ck agy powertools"
+        ],
+        "posts": [],
+        "repo": "WhiteBr1ck/agy-powertools",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "WhiteBr1ck/agy-powertools: Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板"
+        ]
+      },
+      {
+        "term": "io.github.pagecraft",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 42 places (×41.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.pagecraftapi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 42 places (×41.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "abdul basit",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×10.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "basit zahid",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×10.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.peternagy1332",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 9 places (×9.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.peternagy1332",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 9 places (×9.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.usefulapi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 54 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.eliteaiempire",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×7.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "shop",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×7.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "waterdolphinkiller",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "scraper",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 17 places (×6.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "companies",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×5.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.elevenjo00",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.mellow",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.mellow",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "extractor",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×4.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.datatoolsforall",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.juicykebab",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.juicykebab",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.juicy",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "talk shop",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.dtrn2048",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.dtrn2048",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.dtrn2048 talk",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.eurobridge",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-11-29_evening",
     "date": "2026-11-29",
     "slot": "evening",
