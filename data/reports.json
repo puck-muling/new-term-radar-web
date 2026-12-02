@@ -1,5 +1,800 @@
 [
   {
+    "id": "2026-12-02_evening",
+    "date": "2026-12-02",
+    "slot": "evening",
+    "label": "2026-12-02 晚场 (19:00)",
+    "breakouts": 15,
+    "new_breakouts": 2,
+    "leads": 29,
+    "max_velocity": 1048,
+    "max_velocity_repo": "QuixiAI/nvdriver",
+    "repos": [
+      {
+        "repo": "QuixiAI/nvdriver",
+        "owner": "QuixiAI",
+        "name": "nvdriver",
+        "stars": 4816,
+        "velocity": 1048,
+        "delta": 600,
+        "age_days": 4.6,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "4lwayz/portwatch-vi",
+        "owner": "4lwayz",
+        "name": "portwatch-vi",
+        "stars": 8119,
+        "velocity": 774,
+        "delta": 38,
+        "age_days": 10.5,
+        "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "new": false,
+        "zh_description": "GTA VI 能在 PC 上运行了吗？实时追踪社区的重编译与模拟 efforts，每日更新。",
+        "tags": [
+          "全部",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "xcl-dev/xcl",
+        "owner": "xcl-dev",
+        "name": "xcl",
+        "stars": 8989,
+        "velocity": 773,
+        "delta": 23,
+        "age_days": 11.6,
+        "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries",
+        "new": false,
+        "zh_description": "适用于 Windows 的 Xbox Series 兼容层——原生运行主机游戏代码，并重新实现主机系统库",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "nexu-io/opengame",
+        "owner": "nexu-io",
+        "name": "opengame",
+        "stars": 4773,
+        "velocity": 680,
+        "delta": 199,
+        "age_days": 7.0,
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
+        "new": false,
+        "zh_description": "The Super Game Agent — 用 AI 打造你的首款 10 万美元游戏。支持 Unity 和 Unreal，兼容 20 多种编程智能体（Claude Code、Codex、Dee",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "Reukix/Reloc",
+        "owner": "Reukix",
+        "name": "Reloc",
+        "stars": 4576,
+        "velocity": 680,
+        "delta": 77,
+        "age_days": 6.7,
+        "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "new": false,
+        "zh_description": "iOS 外设级定位模拟器（iAP2 / MFi-v3 / NMEA）",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "gary23w/f-ck_data_brokers",
+        "owner": "gary23w",
+        "name": "f-ck_data_brokers",
+        "stars": 3862,
+        "velocity": 676,
+        "delta": 158,
+        "age_days": 5.7,
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
+        "new": false,
+        "zh_description": "f*ck_data_brokers.py 是一款免费开源的 Python 脚本，可向数据经纪商发送退出出售及删除数据的请求",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "alesha-pro/llm.asm",
+        "owner": "alesha-pro",
+        "name": "llm.asm",
+        "stars": 4686,
+        "velocity": 656,
+        "delta": 87,
+        "age_days": 7.1,
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3",
+        "new": false,
+        "zh_description": "Qwen3-0.6B 推理（12 KB）、可裸机启动的操作系统（22 KB），以及从零实现的 Mini-GPT 训练器，配备实时盲文终端界面（3",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      },
+      {
+        "repo": "Wangdev0/ebti",
+        "owner": "Wangdev0",
+        "name": "ebti",
+        "stars": 1161,
+        "velocity": 651,
+        "delta": 1,
+        "age_days": 1.8,
+        "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, ",
+        "new": false,
+        "zh_description": "开源市场事件引擎。Solana、Robinhood Chain 与文件导入统一为一条记录：谁、动作、资产、时间，",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "paipiange/uncensored-nsfw-ai-zh",
+        "owner": "paipiange",
+        "name": "uncensored-nsfw-ai-zh",
+        "stars": 635,
+        "velocity": 635,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "new": true,
+        "variants": [
+          "uncensored nsfw ai zh",
+          "paipiange uncensored nsfw ai zh"
+        ],
+        "zh_description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "ProjectLeonida/mandy",
+        "owner": "ProjectLeonida",
+        "name": "mandy",
+        "stars": 4804,
+        "velocity": 568,
+        "delta": 312,
+        "age_days": 8.5,
+        "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+        "new": false,
+        "zh_description": "Leonida 的后续项目；Leonida 是一款将 GTA VI 从 Xbox 移植至 PC 的界面工具",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "readmet3xt-lab/foxhound",
+        "owner": "readmet3xt-lab",
+        "name": "foxhound",
+        "stars": 3026,
+        "velocity": 544,
+        "delta": 202,
+        "age_days": 5.6,
+        "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated",
+        "new": false,
+        "zh_description": "一个兼容层，可在 Windows 上运行 Xbox Series（GDK）可执行文件：将主机端 Direct3D 12 和 GPU 着色器转换为 Windows 兼容实现",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "EL4CTEO/fast-anything",
+        "owner": "EL4CTEO",
+        "name": "fast-anything",
+        "stars": 5406,
+        "velocity": 498,
+        "delta": 77,
+        "age_days": 10.8,
+        "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, p",
+        "new": false,
+        "zh_description": "别用 Rust 重写整个项目。只重写其中运行缓慢的 5%：先分析应用性能，再借助编程智能体重写热点函数，p",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "baidu/Unlimited-SVG",
+        "owner": "baidu",
+        "name": "Unlimited-SVG",
+        "stars": 1757,
+        "velocity": 240,
+        "delta": 420,
+        "age_days": 7.3,
+        "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+        "new": false,
+        "zh_description": "Unlimited SVG Works: Trace On——将视觉世界投射为 SVG 万物",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "Nwflower/Reims-Go",
+        "owner": "Nwflower",
+        "name": "Reims-Go",
+        "stars": 1663,
+        "velocity": 414,
+        "delta": 185,
+        "age_days": 4.0,
+        "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "new": true,
+        "variants": [
+          "reims go",
+          "nwflower reims go"
+        ],
+        "zh_description": "适用于 Windows 的便携式 GPU 加速 macOS 虚拟机启动器，可在 X86 Windows 平台上运行支持图形加速的 macOS 虚拟机。",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "AFK-surf/xnulinux",
+        "owner": "AFK-surf",
+        "name": "xnulinux",
+        "stars": 4970,
+        "velocity": 413,
+        "delta": 27,
+        "age_days": 12.0,
+        "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+        "new": false,
+        "zh_description": "将 XNU 作为可加载内核模块运行在 Linux 内（让 arm64 Linux 拥有 macOS 风格）",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "lumine2",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #50"
+        ],
+        "examples": [
+          "LumineResearch/Lumine2 (image-text-to-text, ♥51)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "LumineResearch/Lumine2 (image-text-to-text, ♥51)"
+        ]
+      },
+      {
+        "term": "hub galaxy",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #45"
+        ],
+        "examples": [
+          "thomwolf/hub-galaxy (static, ♥16)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "thomwolf/hub-galaxy (static, ♥16)"
+        ]
+      },
+      {
+        "term": "uncensored nsfw ai zh",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout paipiange/uncensored-nsfw-ai-zh ★635 (635/day)"
+        ],
+        "examples": [
+          "paipiange/uncensored-nsfw-ai-zh: 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
+        ],
+        "variants": [
+          "uncensored nsfw ai zh",
+          "paipiange uncensored nsfw ai zh"
+        ],
+        "posts": [],
+        "repo": "paipiange/uncensored-nsfw-ai-zh",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "paipiange/uncensored-nsfw-ai-zh: 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
+        ]
+      },
+      {
+        "term": "reims go",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout Nwflower/Reims-Go ★1663 (414/day, +185 in a day)"
+        ],
+        "examples": [
+          "Nwflower/Reims-Go: Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+        ],
+        "variants": [
+          "reims go",
+          "nwflower reims go"
+        ],
+        "posts": [],
+        "repo": "Nwflower/Reims-Go",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "Nwflower/Reims-Go: 适用于 Windows 的便携式 GPU 加速 macOS 虚拟机启动器，可在 X86 Windows 平台上运行支持图形加速的 macOS 虚拟机。"
+        ]
+      },
+      {
+        "term": "tts",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×3.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "voice",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "tutorials",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 26 places (×14.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "jvondev",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 13 places (×13.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "tutorials deepseek",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 9 places (×9.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "deepseek",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 18 places (×8.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "r1",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 9 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.tidybutton",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 9 places (×7.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.caliberfoundry",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "cyanheads",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×5.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "agy",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×5.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "series",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "what",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×4.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.christurtleday hue",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.christurtleday",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.apifymcpfactory",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.apifymcpfactory",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.apifymcpfactory droid",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "parliament",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.plainkitbin",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "deepseek courseware",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "zhejiang deepseek",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "courseware series",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "hue",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×3.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "theluckystrike",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×3.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "aigc",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-02_morning",
     "date": "2026-12-02",
     "slot": "morning",
