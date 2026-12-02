@@ -1,5 +1,868 @@
 [
   {
+    "id": "2026-12-02_morning",
+    "date": "2026-12-02",
+    "slot": "morning",
+    "label": "2026-12-02 早场 (10:00)",
+    "breakouts": 15,
+    "new_breakouts": 1,
+    "leads": 33,
+    "max_velocity": 999,
+    "max_velocity_repo": "QuixiAI/nvdriver",
+    "repos": [
+      {
+        "repo": "QuixiAI/nvdriver",
+        "owner": "QuixiAI",
+        "name": "nvdriver",
+        "stars": 4216,
+        "velocity": 999,
+        "delta": 1627,
+        "age_days": 4.2,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "Wangdev0/ebti",
+        "owner": "Wangdev0",
+        "name": "ebti",
+        "stars": 1160,
+        "velocity": 824,
+        "delta": 103,
+        "age_days": 1.4,
+        "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, ",
+        "new": false,
+        "zh_description": "开源市场事件引擎。Solana、Robinhood Chain 与文件导入统一为一条记录：谁、动作、资产、时间，",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "4lwayz/portwatch-vi",
+        "owner": "4lwayz",
+        "name": "portwatch-vi",
+        "stars": 8081,
+        "velocity": 799,
+        "delta": 89,
+        "age_days": 10.1,
+        "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "new": false,
+        "zh_description": "GTA VI 能在 PC 上运行了吗？实时追踪社区的重编译与模拟 efforts，每日更新。",
+        "tags": [
+          "全部",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "xcl-dev/xcl",
+        "owner": "xcl-dev",
+        "name": "xcl",
+        "stars": 8966,
+        "velocity": 797,
+        "delta": 19,
+        "age_days": 11.2,
+        "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries",
+        "new": false,
+        "zh_description": "适用于 Windows 的 Xbox Series 兼容层——原生运行主机游戏代码，并重新实现主机系统库",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "Reukix/Reloc",
+        "owner": "Reukix",
+        "name": "Reloc",
+        "stars": 4499,
+        "velocity": 708,
+        "delta": 135,
+        "age_days": 6.4,
+        "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "new": false,
+        "zh_description": "iOS 外设级定位模拟器（iAP2 / MFi-v3 / NMEA）",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "gary23w/f-ck_data_brokers",
+        "owner": "gary23w",
+        "name": "f-ck_data_brokers",
+        "stars": 3704,
+        "velocity": 694,
+        "delta": 279,
+        "age_days": 5.3,
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
+        "new": false,
+        "zh_description": "f*ck_data_brokers.py 是一款免费开源的 Python 脚本，可向数据经纪商发送退出出售及删除数据的请求",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "nexu-io/opengame",
+        "owner": "nexu-io",
+        "name": "opengame",
+        "stars": 4574,
+        "velocity": 689,
+        "delta": 218,
+        "age_days": 6.6,
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
+        "new": false,
+        "zh_description": "The Super Game Agent — 用 AI 打造你的首款 10 万美元游戏。支持 Unity 和 Unreal，兼容 20 多种编程智能体（Claude Code、Codex、Dee",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "alesha-pro/llm.asm",
+        "owner": "alesha-pro",
+        "name": "llm.asm",
+        "stars": 4599,
+        "velocity": 679,
+        "delta": 192,
+        "age_days": 6.8,
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3",
+        "new": false,
+        "zh_description": "Qwen3-0.6B 推理（12 KB）、可裸机启动的操作系统（22 KB），以及从零实现的 Mini-GPT 训练器，配备实时盲文终端界面（3",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      },
+      {
+        "repo": "baidu/Unlimited-SVG",
+        "owner": "baidu",
+        "name": "Unlimited-SVG",
+        "stars": 1337,
+        "velocity": 193,
+        "delta": 651,
+        "age_days": 6.9,
+        "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+        "new": true,
+        "variants": [
+          "unlimited svg",
+          "baidu unlimited svg"
+        ],
+        "zh_description": "Unlimited SVG Works: Trace On——将视觉世界投射为 SVG 万物",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "readmet3xt-lab/foxhound",
+        "owner": "readmet3xt-lab",
+        "name": "foxhound",
+        "stars": 2824,
+        "velocity": 544,
+        "delta": 649,
+        "age_days": 5.2,
+        "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated",
+        "new": false,
+        "zh_description": "一个兼容层，可在 Windows 上运行 Xbox Series（GDK）可执行文件：将主机端 Direct3D 12 和 GPU 着色器转换为 Windows 兼容实现",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "ProjectLeonida/mandy",
+        "owner": "ProjectLeonida",
+        "name": "mandy",
+        "stars": 4492,
+        "velocity": 555,
+        "delta": 533,
+        "age_days": 8.1,
+        "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+        "new": false,
+        "zh_description": "Leonida 的后续项目；Leonida 是一款将 GTA VI 从 Xbox 移植至 PC 的界面工具",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "stonemillkeystone33/nsp-box-emulator-x64",
+        "owner": "stonemillkeystone33",
+        "name": "nsp-box-emulator-x64",
+        "stars": 677,
+        "velocity": 551,
+        "delta": -3,
+        "age_days": 1.2,
+        "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
+        "new": false,
+        "zh_description": "NSP Box、NSP Box 免费下载 Windows x64、NSP Box Pro 便携工作室安装版、Nsp Box 模拟器",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "EL4CTEO/fast-anything",
+        "owner": "EL4CTEO",
+        "name": "fast-anything",
+        "stars": 5329,
+        "velocity": 509,
+        "delta": 107,
+        "age_days": 10.5,
+        "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, p",
+        "new": false,
+        "zh_description": "别用 Rust 重写整个项目。只重写其中运行缓慢的 5%：先分析应用性能，再借助编程智能体重写热点函数，p",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "EchoStretch/kstuff-ng",
+        "owner": "EchoStretch",
+        "name": "kstuff-ng",
+        "stars": 864,
+        "velocity": 431,
+        "delta": 87,
+        "age_days": 2.0,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "AFK-surf/xnulinux",
+        "owner": "AFK-surf",
+        "name": "xnulinux",
+        "stars": 4943,
+        "velocity": 424,
+        "delta": 41,
+        "age_days": 11.7,
+        "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+        "new": false,
+        "zh_description": "将 XNU 作为可加载内核模块运行在 Linux 内（让 arm64 Linux 拥有 macOS 风格）",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "libra tts",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #30"
+        ],
+        "examples": [
+          "Ekam/Libra-TTS (text-to-speech, ♥104)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "voice",
+        "one_click": null,
+        "zh_examples": [
+          "Ekam/Libra-TTS (text-to-speech, ♥104)"
+        ]
+      },
+      {
+        "term": "inkling 2 mini ora",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #25"
+        ],
+        "examples": [
+          "oracomputing/Inkling-2-Mini-Ora-GGUF (image-text-to-text, ♥105)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "oracomputing/Inkling-2-Mini-Ora-GGUF (image-text-to-text, ♥105)"
+        ]
+      },
+      {
+        "term": "caveling 2 mini",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #44"
+        ],
+        "examples": [
+          "caveman-so/caveling-2-mini (image-text-to-text, ♥156)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "caveman-so/caveling-2-mini (image-text-to-text, ♥156)"
+        ]
+      },
+      {
+        "term": "ergo",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #4"
+        ],
+        "examples": [
+          "Amazon-FMR/Ergo (text-generation, ♥710)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "Amazon-FMR/Ergo (text-generation, ♥710)"
+        ]
+      },
+      {
+        "term": "cellgemma e4b",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #19"
+        ],
+        "examples": [
+          "google/cellgemma-e4b (text-generation, ♥146)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "google/cellgemma-e4b (text-generation, ♥146)"
+        ]
+      },
+      {
+        "term": "harness leaderboard",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #13"
+        ],
+        "examples": [
+          "harness-hub/harness-leaderboard (docker, ♥597)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "harness-hub/harness-leaderboard (docker, ♥597)"
+        ]
+      },
+      {
+        "term": "cellgemma",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #40"
+        ],
+        "examples": [
+          "google/cellgemma (gradio, ♥19)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "google/cellgemma (gradio, ♥19)"
+        ]
+      },
+      {
+        "term": "unlimited svg",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout baidu/Unlimited-SVG ★1337 (193/day, +651 in a day)"
+        ],
+        "examples": [
+          "baidu/Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything"
+        ],
+        "variants": [
+          "unlimited svg",
+          "baidu unlimited svg"
+        ],
+        "posts": [],
+        "repo": "baidu/Unlimited-SVG",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "baidu/Unlimited-SVG: Unlimited SVG Works: Trace On——将视觉世界投射为 SVG 万物"
+        ]
+      },
+      {
+        "term": "connectors cz.mpo",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×11.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "cz.mpo distribuce",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×11.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "openanysi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×7.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "beiing human",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "second desk",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "businesses",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "second",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 9 places (×6.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.euroscrape",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "xyz.quantumatlas",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors xyz.quantumatlas",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.christurtleday hue",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.4)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.christurtleday",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.4)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.usefulapi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 41 places (×5.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.usefulapi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 41 places (×5.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "app.datatoll",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors app.datatoll",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "official records",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.jjordpy official",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "pwasniowski",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "wjrosa",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "hue",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×4.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.jjord",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.jjordpy",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "official",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×4.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "desk",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×4.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-01_evening",
     "date": "2026-12-01",
     "slot": "evening",
