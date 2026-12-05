@@ -1,5 +1,820 @@
 [
   {
+    "id": "2026-12-05_morning",
+    "date": "2026-12-05",
+    "slot": "morning",
+    "label": "2026-12-05 早场 (10:00)",
+    "breakouts": 15,
+    "new_breakouts": 1,
+    "leads": 30,
+    "max_velocity": 3353,
+    "max_velocity_repo": "wrong-nebula/forma",
+    "repos": [
+      {
+        "repo": "wrong-nebula/forma",
+        "owner": "wrong-nebula",
+        "name": "forma",
+        "stars": 7803,
+        "velocity": 3353,
+        "delta": 1345,
+        "age_days": 2.3,
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "new": false,
+        "zh_description": "一个仅 1.2 MB、采用纯 Rust 重写的无头版 Blender，专为 AI 智能体打造，提供 3D B-rep 建模引擎、CLI 和 MCP 服务器",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent",
+          "ui"
+        ]
+      },
+      {
+        "repo": "mxhm11cr/WSM",
+        "owner": "mxhm11cr",
+        "name": "WSM",
+        "stars": 3217,
+        "velocity": 1181,
+        "delta": 531,
+        "age_days": 2.7,
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "new": false,
+        "zh_description": "在 Windows 桌面端运行 macOS 应用，支持后台运行时和集成式应用窗口",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "nvdriver/nvdriver",
+        "owner": "nvdriver",
+        "name": "nvdriver",
+        "stars": 6676,
+        "velocity": 925,
+        "delta": 200,
+        "age_days": 7.2,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "4lwayz/portwatch-vi",
+        "owner": "4lwayz",
+        "name": "portwatch-vi",
+        "stars": 8457,
+        "velocity": 645,
+        "delta": 60,
+        "age_days": 13.1,
+        "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "new": false,
+        "zh_description": "GTA VI 能在 PC 上运行了吗？实时追踪社区的重编译与模拟 efforts，每日更新。",
+        "tags": [
+          "全部",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "luka0x12/Lyra",
+        "owner": "luka0x12",
+        "name": "Lyra",
+        "stars": 1423,
+        "velocity": 643,
+        "delta": 397,
+        "age_days": 2.2,
+        "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the f",
+        "new": false,
+        "zh_description": "一个仅含解码器架构的 Transformer，具有 3.26 亿参数，从零开始训练，使用单张 RTX 3060 Ti 读取了 64 亿个词元。包含 f",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "alesha-pro/llm.asm",
+        "owner": "alesha-pro",
+        "name": "llm.asm",
+        "stars": 5847,
+        "velocity": 598,
+        "delta": 173,
+        "age_days": 9.8,
+        "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
+        "new": false,
+        "zh_description": "不止 Linux、CUDA 和操作系统：这是一套裸机 UEFI Ring-0 自我进化 AI OS，可在单张 RTX 3090 上运行 Qwen4-35B-A3B",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "nexu-io/opengame",
+        "owner": "nexu-io",
+        "name": "opengame",
+        "stars": 5471,
+        "velocity": 567,
+        "delta": 103,
+        "age_days": 9.6,
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
+        "new": false,
+        "zh_description": "The Super Game Agent — 用 AI 打造你的首款 10 万美元游戏。支持 Unity 和 Unreal，兼容 20 多种编程智能体（Claude Code、Codex、Dee",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "gary23w/f-ck_data_brokers",
+        "owner": "gary23w",
+        "name": "f-ck_data_brokers",
+        "stars": 4571,
+        "velocity": 548,
+        "delta": 113,
+        "age_days": 8.3,
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
+        "new": false,
+        "zh_description": "f*ck_data_brokers.py 是一款免费开源的 Python 脚本，可向数据经纪商发送退出出售及删除数据的请求",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "Reukix/Reloc",
+        "owner": "Reukix",
+        "name": "Reloc",
+        "stars": 4845,
+        "velocity": 518,
+        "delta": 34,
+        "age_days": 9.4,
+        "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "new": false,
+        "zh_description": "iOS 外设级定位模拟器（iAP2 / MFi-v3 / NMEA）",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "RX-003/g1-multiline-research",
+        "owner": "RX-003",
+        "name": "g1-multiline-research",
+        "stars": 742,
+        "velocity": 511,
+        "delta": 141,
+        "age_days": 1.5,
+        "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+        "new": false,
+        "zh_description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "MiniMax-AI/MiniMax-M4",
+        "owner": "MiniMax-AI",
+        "name": "MiniMax-M4",
+        "stars": 901,
+        "velocity": 504,
+        "delta": 140,
+        "age_days": 1.8,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "EL4CTEO/fast-anything",
+        "owner": "EL4CTEO",
+        "name": "fast-anything",
+        "stars": 6478,
+        "velocity": 481,
+        "delta": 268,
+        "age_days": 13.5,
+        "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, p",
+        "new": false,
+        "zh_description": "别用 Rust 重写整个项目。只重写其中运行缓慢的 5%：先分析应用性能，再借助编程智能体重写热点函数，p",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "sarvarbekabdupattoyev/dictator-win",
+        "owner": "sarvarbekabdupattoyev",
+        "name": "dictator-win",
+        "stars": 751,
+        "velocity": 469,
+        "delta": null,
+        "age_days": 1.6,
+        "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under y",
+        "new": true,
+        "variants": [
+          "dictator win",
+          "sarvarbekabdupattoyev dictator win",
+          "sarvarbek dictator win"
+        ],
+        "zh_description": "Windows  dictator：一款替你打字、听懂你说话的个人电脑 AI 智能体。支持任意应用、任意模型的语音输入，以及 Telegram 下的 y",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "agent"
+        ]
+      },
+      {
+        "repo": "DeadInternetStudios/100x-engineer-skill",
+        "owner": "DeadInternetStudios",
+        "name": "100x-engineer-skill",
+        "stars": 4278,
+        "velocity": 368,
+        "delta": 140,
+        "age_days": 11.6,
+        "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+        "new": false,
+        "zh_description": "100x 是一款由前 Cursor 工程师打造的技能，可将提示词转化为经过形式化验证、可投入生产的代码",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "Nwflower/Reims-Go",
+        "owner": "Nwflower",
+        "name": "Reims-Go",
+        "stars": 2314,
+        "velocity": 348,
+        "delta": 137,
+        "age_days": 6.6,
+        "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "new": false,
+        "zh_description": "适用于 Windows 的便携式 GPU 加速 macOS 虚拟机启动器，可在 X86 Windows 平台上运行支持图形加速的 macOS 虚拟机。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "qwen4",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #18"
+        ],
+        "examples": [
+          "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text, ♥262)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text, ♥262)"
+        ]
+      },
+      {
+        "term": "qwen4 obliterated",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #42"
+        ],
+        "examples": [
+          "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED (image-text-to-text, ♥142)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED (image-text-to-text, ♥142)"
+        ]
+      },
+      {
+        "term": "flung",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #36"
+        ],
+        "examples": [
+          "black-forest-labs/flung-8b (text-generation, ♥107)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "black-forest-labs/flung-8b (text-generation, ♥107)"
+        ]
+      },
+      {
+        "term": "qwen3.8",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #40"
+        ],
+        "examples": [
+          "unsloth/Qwen3.8-27B-GGUF (?, ♥6125)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "unsloth/Qwen3.8-27B-GGUF (?, ♥6125)"
+        ]
+      },
+      {
+        "term": "dictator win",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout sarvarbekabdupattoyev/dictator-win ★751 (469/day)"
+        ],
+        "examples": [
+          "sarvarbekabdupattoyev/dictator-win: Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under y"
+        ],
+        "variants": [
+          "dictator win",
+          "sarvarbekabdupattoyev dictator win",
+          "sarvarbek dictator win"
+        ],
+        "posts": [],
+        "repo": "sarvarbekabdupattoyev/dictator-win",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "sarvarbekabdupattoyev/dictator-win: Windows  dictator：一款替你打字、听懂你说话的个人电脑 AI 智能体。支持任意应用、任意模型的语音输入，以及 Telegram 下的 y"
+        ]
+      },
+      {
+        "term": "theluckystrike",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 25 places (×13.4)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.adelyons",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×12.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "mwangi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×11.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.thairumwangi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×11.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.thairu",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×11.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.cleanscrape",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×10.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.clean",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×9.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "openfda",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×9.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.theluckystrike",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 25 places (×8.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.theluckystrike",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 25 places (×8.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "scrape",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×8.4)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.oddlyclever",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.oddlyclever",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "openfda device",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×7.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "valentinahez9999",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.clickflame",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "truongbang",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "khoap1220",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "khoap1220 hue",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "ebi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "solar",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.craftcamp1",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "camp1",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.craft",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "hue a2a",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-04_evening",
     "date": "2026-12-04",
     "slot": "evening",
