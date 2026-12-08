@@ -1,5 +1,938 @@
 [
   {
+    "id": "2026-12-08_morning",
+    "date": "2026-12-08",
+    "slot": "morning",
+    "label": "2026-12-08 早场 (10:00)",
+    "breakouts": 15,
+    "new_breakouts": 5,
+    "leads": 33,
+    "max_velocity": 3609,
+    "max_velocity_repo": "larpcity/larp",
+    "repos": [
+      {
+        "repo": "larpcity/larp",
+        "owner": "larpcity",
+        "name": "larp",
+        "stars": 9450,
+        "velocity": 3609,
+        "delta": 3455,
+        "age_days": 2.6,
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
+        "new": false,
+        "zh_description": "larp（CNF Build）——GPL-3.0-or-later 许可的 Xbox Series 到 Windows D3D12 兼容层源码（提交版本 1c2a608）。不含游戏文件",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "wrong-nebula/sculta",
+        "owner": "wrong-nebula",
+        "name": "sculta",
+        "stars": 12807,
+        "velocity": 2404,
+        "delta": null,
+        "age_days": 5.3,
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "new": true,
+        "variants": [
+          "sculta",
+          "wrong-nebula sculta",
+          "nebula sculta"
+        ],
+        "zh_description": "一个仅 1.2 MB、采用纯 Rust 重写的无头版 Blender，专为 AI 智能体打造，提供 3D B-rep 建模引擎、CLI 和 MCP 服务器",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发",
+          "智能体/Agent",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity",
+          "agent",
+          "ui"
+        ]
+      },
+      {
+        "repo": "HKUDS/Game-Anything",
+        "owner": "HKUDS",
+        "name": "Game-Anything",
+        "stars": 2479,
+        "velocity": 1328,
+        "delta": 1688,
+        "age_days": 1.9,
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "new": false,
+        "zh_description": "Game-Anything：玩遍游戏，学尽万物。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "mxhm11cr/WSM",
+        "owner": "mxhm11cr",
+        "name": "WSM",
+        "stars": 5118,
+        "velocity": 894,
+        "delta": 622,
+        "age_days": 5.7,
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "new": false,
+        "zh_description": "在 Windows 桌面端运行 macOS 应用，支持后台运行时和集成式应用窗口",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "nvdriver/nvdriver",
+        "owner": "nvdriver",
+        "name": "nvdriver",
+        "stars": 7589,
+        "velocity": 743,
+        "delta": 241,
+        "age_days": 10.2,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "ibelick/skills",
+        "owner": "ibelick",
+        "name": "skills",
+        "stars": 2511,
+        "velocity": 324,
+        "delta": 697,
+        "age_days": 7.7,
+        "description": "Making things with agents.",
+        "new": false,
+        "zh_description": "用智能体创造东西。",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "xikhar/pixelcore",
+        "owner": "xikhar",
+        "name": "pixelcore",
+        "stars": 1501,
+        "velocity": 371,
+        "delta": 681,
+        "age_days": 4.0,
+        "description": "An Agent Skill for making pixel art games and animations",
+        "new": true,
+        "variants": [
+          "pixelcore",
+          "xikhar pixelcore",
+          "shikhar pixelcore"
+        ],
+        "zh_description": "用于制作像素艺术游戏和动画的智能体技能",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "智能体/Agent",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "agent",
+          "ui"
+        ]
+      },
+      {
+        "repo": "zhojyu/nedo",
+        "owner": "zhojyu",
+        "name": "nedo",
+        "stars": 1107,
+        "velocity": 104,
+        "delta": 609,
+        "age_days": 10.6,
+        "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
+        "new": true,
+        "variants": [
+          "nedo",
+          "zhojyu nedo",
+          "zhou nedo"
+        ],
+        "zh_description": "神经可变形优化器（Neural Deformable Optimizer，NeDO）的实现，一种通用的神经求解器。",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "MiniMax-AI/MFlashKV",
+        "owner": "MiniMax-AI",
+        "name": "MFlashKV",
+        "stars": 1613,
+        "velocity": 571,
+        "delta": null,
+        "age_days": 2.8,
+        "description": "",
+        "new": true,
+        "variants": [
+          "mflashkv",
+          "minimax-ai mflashkv",
+          "minimax mflashkv"
+        ],
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "alesha-pro/llm.asm",
+        "owner": "alesha-pro",
+        "name": "llm.asm",
+        "stars": 6583,
+        "velocity": 515,
+        "delta": 177,
+        "age_days": 12.8,
+        "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
+        "new": false,
+        "zh_description": "不止 Linux、CUDA 和操作系统：这是一套裸机 UEFI Ring-0 自我进化 AI OS，可在单张 RTX 3090 上运行 Qwen4-35B-A3B",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "openai/mcpfs",
+        "owner": "openai",
+        "name": "mcpfs",
+        "stars": 3000,
+        "velocity": 489,
+        "delta": 418,
+        "age_days": 6.1,
+        "description": "MCP Filesystem Tools",
+        "new": false,
+        "zh_description": "MCP 文件系统工具",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "datawhalechina/how-agentic",
+        "owner": "datawhalechina",
+        "name": "how-agentic",
+        "stars": 827,
+        "velocity": 228,
+        "delta": 488,
+        "age_days": 3.6,
+        "description": "📚 《从零开始设计智能体》",
+        "new": true,
+        "variants": [
+          "how agentic",
+          "datawhalechina how agentic",
+          "datawhale how agentic"
+        ],
+        "zh_description": "📚 《从零开始设计智能体》",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "agent"
+        ]
+      },
+      {
+        "repo": "atomsprout/vphone-windows",
+        "owner": "atomsprout",
+        "name": "vphone-windows",
+        "stars": 962,
+        "velocity": 487,
+        "delta": 375,
+        "age_days": 2.0,
+        "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+        "new": false,
+        "zh_description": "在 x86-64 Windows 上以窗口化应用运行完整版 iOS：基于 QEMU 模拟虚拟 iPhone，并通过 Vulkan 实现 GPU 渲染。",
+        "tags": [
+          "全部",
+          "视觉/UI",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "ui",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "nexu-io/opengame",
+        "owner": "nexu-io",
+        "name": "opengame",
+        "stars": 6052,
+        "velocity": 479,
+        "delta": 212,
+        "age_days": 12.6,
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
+        "new": false,
+        "zh_description": "The Super Game Agent — 用 AI 打造你的首款 10 万美元游戏。支持 Unity 和 Unreal，兼容 20 多种编程智能体（Claude Code、Codex、Dee",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "gary23w/f-ck_data_brokers",
+        "owner": "gary23w",
+        "name": "f-ck_data_brokers",
+        "stars": 4961,
+        "velocity": 438,
+        "delta": 115,
+        "age_days": 11.3,
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
+        "new": false,
+        "zh_description": "f*ck_data_brokers.py 是一款免费开源的 Python 脚本，可向数据经纪商发送退出出售及删除数据的请求",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "vidu s3",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #34"
+        ],
+        "examples": [
+          "GensPI/Vidu-S3 (image-to-video, ♥115)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "GensPI/Vidu-S3 (image-to-video, ♥115)"
+        ]
+      },
+      {
+        "term": "cohere transcribe 2.0",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #13"
+        ],
+        "examples": [
+          "CohereLabs/cohere-transcribe-2.0 (automatic-speech-recognition, ♥227)",
+          "CohereLabs/cohere-transcribe-2.0 (gradio, ♥28)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "voice",
+        "one_click": null,
+        "zh_examples": [
+          "CohereLabs/cohere-transcribe-2.0 (automatic-speech-recognition, ♥227)",
+          "CohereLabs/cohere-transcribe-2.0 (gradio, ♥28)"
+        ]
+      },
+      {
+        "term": "cohere transcribe 2.0 nano",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #42"
+        ],
+        "examples": [
+          "CohereLabs/cohere-transcribe-2.0-nano (automatic-speech-recognition, ♥103)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "voice",
+        "one_click": null,
+        "zh_examples": [
+          "CohereLabs/cohere-transcribe-2.0-nano (automatic-speech-recognition, ♥103)"
+        ]
+      },
+      {
+        "term": "pixelcore",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout xikhar/pixelcore ★1501 (371/day, +681 in a day)"
+        ],
+        "examples": [
+          "xikhar/pixelcore: An Agent Skill for making pixel art games and animations"
+        ],
+        "variants": [
+          "pixelcore",
+          "xikhar pixelcore",
+          "shikhar pixelcore"
+        ],
+        "posts": [],
+        "repo": "xikhar/pixelcore",
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "xikhar/pixelcore: 用于制作像素艺术游戏和动画的智能体技能"
+        ]
+      },
+      {
+        "term": "sculta",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout wrong-nebula/sculta ★12807 (2404/day)"
+        ],
+        "examples": [
+          "wrong-nebula/sculta: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+        ],
+        "variants": [
+          "sculta",
+          "wrong-nebula sculta",
+          "nebula sculta"
+        ],
+        "posts": [],
+        "repo": "wrong-nebula/sculta",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "wrong-nebula/sculta: 一个仅 1.2 MB、采用纯 Rust 重写的无头版 Blender，专为 AI 智能体打造，提供 3D B-rep 建模引擎、CLI 和 MCP 服务器"
+        ]
+      },
+      {
+        "term": "nedo",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout zhojyu/nedo ★1107 (104/day, +609 in a day)"
+        ],
+        "examples": [
+          "zhojyu/nedo: Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver."
+        ],
+        "variants": [
+          "nedo",
+          "zhojyu nedo",
+          "zhou nedo"
+        ],
+        "posts": [],
+        "repo": "zhojyu/nedo",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "zhojyu/nedo: 神经可变形优化器（Neural Deformable Optimizer，NeDO）的实现，一种通用的神经求解器。"
+        ]
+      },
+      {
+        "term": "mflashkv",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout MiniMax-AI/MFlashKV ★1613 (571/day)"
+        ],
+        "examples": [
+          "MiniMax-AI/MFlashKV: "
+        ],
+        "variants": [
+          "mflashkv",
+          "minimax-ai mflashkv",
+          "minimax mflashkv"
+        ],
+        "posts": [],
+        "repo": "MiniMax-AI/MFlashKV",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "MiniMax-AI/MFlashKV: "
+        ]
+      },
+      {
+        "term": "how agentic",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout datawhalechina/how-agentic ★827 (228/day, +488 in a day)"
+        ],
+        "examples": [
+          "datawhalechina/how-agentic: 📚 《从零开始设计智能体》"
+        ],
+        "variants": [
+          "how agentic",
+          "datawhalechina how agentic",
+          "datawhale how agentic"
+        ],
+        "posts": [],
+        "repo": "datawhalechina/how-agentic",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "datawhalechina/how-agentic: 📚 《从零开始设计智能体》"
+        ]
+      },
+      {
+        "term": "skupriienko",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 49 places (×47.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.pjrpjr",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 16 places (×15.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.adelyons",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 14 places (×13.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.jvondev",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×12.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.jvondev",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×12.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "dev.workers.quantforge",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×10.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "data.quantforge hub",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×10.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "dev.workers.quantforge data.quantforge",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×10.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors dev.workers.quantforge",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×10.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "pjrpjr",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×9.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "cloudcorprecords",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 35 places (×8.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "records",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 36 places (×8.4)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "corp",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 36 places (×8.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "scene f495.proxme",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "dev.workers.spring scene",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors dev.workers.spring",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.ashota",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.ashota",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.ashota dev",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "essence",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×6.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "bazaar",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.4)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "sports",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×5.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "davetza",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "cloud",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 38 places (×4.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "com.rentleyai",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-07_evening",
     "date": "2026-12-07",
     "slot": "evening",
