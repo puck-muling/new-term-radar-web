@@ -1,5 +1,988 @@
 [
   {
+    "id": "2026-12-08_evening",
+    "date": "2026-12-08",
+    "slot": "evening",
+    "label": "2026-12-08 晚场 (19:00)",
+    "breakouts": 15,
+    "new_breakouts": 7,
+    "leads": 35,
+    "max_velocity": 3490,
+    "max_velocity_repo": "larpcity/larp",
+    "repos": [
+      {
+        "repo": "larpcity/larp",
+        "owner": "larpcity",
+        "name": "larp",
+        "stars": 10449,
+        "velocity": 3490,
+        "delta": 999,
+        "age_days": 3.0,
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
+        "new": false,
+        "zh_description": "larp（CNF Build）——GPL-3.0-or-later 许可的 Xbox Series 到 Windows D3D12 兼容层源码（提交版本 1c2a608）。不含游戏文件",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "wrong-nebula/sculta",
+        "owner": "wrong-nebula",
+        "name": "sculta",
+        "stars": 13350,
+        "velocity": 2341,
+        "delta": 543,
+        "age_days": 5.7,
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "new": false,
+        "zh_description": "一个仅 1.2 MB、采用纯 Rust 重写的无头版 Blender，专为 AI 智能体打造，提供 3D B-rep 建模引擎、CLI 和 MCP 服务器",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent",
+          "ui"
+        ]
+      },
+      {
+        "repo": "HKUDS/Game-Anything",
+        "owner": "HKUDS",
+        "name": "Game-Anything",
+        "stars": 3140,
+        "velocity": 1401,
+        "delta": 661,
+        "age_days": 2.2,
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "new": false,
+        "zh_description": "Game-Anything：玩遍游戏，学尽万物。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "mxhm11cr/WSM",
+        "owner": "mxhm11cr",
+        "name": "WSM",
+        "stars": 5423,
+        "velocity": 889,
+        "delta": 305,
+        "age_days": 6.1,
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "new": false,
+        "zh_description": "在 Windows 桌面端运行 macOS 应用，支持后台运行时和集成式应用窗口",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "nvdriver/nvdriver",
+        "owner": "nvdriver",
+        "name": "nvdriver",
+        "stars": 7658,
+        "velocity": 723,
+        "delta": 69,
+        "age_days": 10.6,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "sai2fast/zword",
+        "owner": "sai2fast",
+        "name": "zword",
+        "stars": 773,
+        "velocity": 662,
+        "delta": 382,
+        "age_days": 1.2,
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o",
+        "new": true,
+        "variants": [
+          "zword",
+          "sai2fast zword",
+          "patrick zword"
+        ],
+        "zh_description": "专为 AI 智能体打造的逆向工程引擎。几秒内即可反编译整个二进制文件；每个答案均有 o 作为依据",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "智能体/Agent",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "agent",
+          "ui"
+        ]
+      },
+      {
+        "repo": "MiniMax-AI/MFlashKV",
+        "owner": "MiniMax-AI",
+        "name": "MFlashKV",
+        "stars": 2088,
+        "velocity": 653,
+        "delta": 475,
+        "age_days": 3.2,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "shengshu-ai/Vidu-S3",
+        "owner": "shengshu-ai",
+        "name": "Vidu-S3",
+        "stars": 566,
+        "velocity": 566,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+        "new": true,
+        "variants": [
+          "vidu s3",
+          "shengshu-ai vidu s3",
+          "genspi vidu s3"
+        ],
+        "zh_description": "Vidu S3 的开源代码仓库：实时交互、编辑以及代码驱动的游戏体验。",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "onuncapca1973/patchmind-free-api-for-blender",
+        "owner": "onuncapca1973",
+        "name": "patchmind-free-api-for-blender",
+        "stars": 523,
+        "velocity": 523,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle,",
+        "new": true,
+        "variants": [
+          "patchmind free api for blender",
+          "onuncapca1973 patchmind free api for blender"
+        ],
+        "zh_description": "适用于 Blender 的免费 AI 工具，只编辑你选定的内容：框选区域、选择面或点击对象，即可重塑纹理、改变风格，",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "peroroti1973/biomewright",
+        "owner": "peroroti1973",
+        "name": "biomewright",
+        "stars": 521,
+        "velocity": 521,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p",
+        "new": true,
+        "variants": [
+          "biomewright",
+          "peroroti1973 biomewright"
+        ],
+        "zh_description": "<p align=\"center\"><img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"></p>",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "bigedpauprof1983/commonvault",
+        "owner": "bigedpauprof1983",
+        "name": "commonvault",
+        "stars": 515,
+        "velocity": 515,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p",
+        "new": true,
+        "variants": [
+          "commonvault",
+          "bigedpauprof1983 commonvault"
+        ],
+        "zh_description": "<p align=\"center\"><img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"></p>",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "righrasliastif1987/quadsmith",
+        "owner": "righrasliastif1987",
+        "name": "quadsmith",
+        "stars": 513,
+        "velocity": 513,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
+        "new": true,
+        "variants": [
+          "quadsmith",
+          "righrasliastif1987 quadsmith"
+        ],
+        "zh_description": "<p align=\"center\"><img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"></p>",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "alesha-pro/llm.asm",
+        "owner": "alesha-pro",
+        "name": "llm.asm",
+        "stars": 6656,
+        "velocity": 506,
+        "delta": 73,
+        "age_days": 13.1,
+        "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
+        "new": false,
+        "zh_description": "不止 Linux、CUDA 和操作系统：这是一套裸机 UEFI Ring-0 自我进化 AI OS，可在单张 RTX 3090 上运行 Qwen4-35B-A3B",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "atomsprout/vphone-windows",
+        "owner": "atomsprout",
+        "name": "vphone-windows",
+        "stars": 1156,
+        "velocity": 492,
+        "delta": 194,
+        "age_days": 2.3,
+        "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+        "new": false,
+        "zh_description": "在 x86-64 Windows 上以窗口化应用运行完整版 iOS：基于 QEMU 模拟虚拟 iPhone，并通过 Vulkan 实现 GPU 渲染。",
+        "tags": [
+          "全部",
+          "视觉/UI",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "ui",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "liebridunin1973/meshmuse",
+        "owner": "liebridunin1973",
+        "name": "meshmuse",
+        "stars": 670,
+        "velocity": 477,
+        "delta": 235,
+        "age_days": 1.4,
+        "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in y",
+        "new": true,
+        "variants": [
+          "meshmuse",
+          "liebridunin1973 meshmuse"
+        ],
+        "zh_description": "面向 Blender 的 AI 助手与 MCP 桥接工具：可与本地或云端模型对话，让模型在 Blender 中创建对象、材质和灯光",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "智能体/Agent",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "agent",
+          "ui"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "codecopsd h3 ref2va",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #44"
+        ],
+        "examples": [
+          "HikariDawn/CodecOPSD-H3-Ref2VA (image-text-to-video, ♥125)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "HikariDawn/CodecOPSD-H3-Ref2VA (image-text-to-video, ♥125)"
+        ]
+      },
+      {
+        "term": "vggt omega",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #46"
+        ],
+        "examples": [
+          "facebook/VGGT-Omega (?, ♥1048)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "facebook/VGGT-Omega (?, ♥1048)"
+        ]
+      },
+      {
+        "term": "moe blogpost ru",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #34"
+        ],
+        "examples": [
+          "alesha-pro/moe-blogpost-ru (static, ♥23)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "alesha-pro/moe-blogpost-ru (static, ♥23)"
+        ]
+      },
+      {
+        "term": "zword",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout sai2fast/zword ★773 (662/day, +382 in a day)"
+        ],
+        "examples": [
+          "sai2fast/zword: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o"
+        ],
+        "variants": [
+          "zword",
+          "sai2fast zword",
+          "patrick zword"
+        ],
+        "posts": [],
+        "repo": "sai2fast/zword",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "sai2fast/zword: 专为 AI 智能体打造的逆向工程引擎。几秒内即可反编译整个二进制文件；每个答案均有 o 作为依据"
+        ]
+      },
+      {
+        "term": "vidu s3",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout shengshu-ai/Vidu-S3 ★566 (566/day)"
+        ],
+        "examples": [
+          "shengshu-ai/Vidu-S3: The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
+        ],
+        "variants": [
+          "vidu s3",
+          "shengshu-ai vidu s3",
+          "genspi vidu s3"
+        ],
+        "posts": [],
+        "repo": "shengshu-ai/Vidu-S3",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "shengshu-ai/Vidu-S3: Vidu S3 的开源代码仓库：实时交互、编辑以及代码驱动的游戏体验。"
+        ]
+      },
+      {
+        "term": "patchmind free api for blender",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout onuncapca1973/patchmind-free-api-for-blender ★523 (523/day)"
+        ],
+        "examples": [
+          "onuncapca1973/patchmind-free-api-for-blender: Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle,"
+        ],
+        "variants": [
+          "patchmind free api for blender",
+          "onuncapca1973 patchmind free api for blender"
+        ],
+        "posts": [],
+        "repo": "onuncapca1973/patchmind-free-api-for-blender",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "onuncapca1973/patchmind-free-api-for-blender: 适用于 Blender 的免费 AI 工具，只编辑你选定的内容：框选区域、选择面或点击对象，即可重塑纹理、改变风格，"
+        ]
+      },
+      {
+        "term": "biomewright",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout peroroti1973/biomewright ★521 (521/day)"
+        ],
+        "examples": [
+          "peroroti1973/biomewright: <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p"
+        ],
+        "variants": [
+          "biomewright",
+          "peroroti1973 biomewright"
+        ],
+        "posts": [],
+        "repo": "peroroti1973/biomewright",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "peroroti1973/biomewright: <p align=\"center\"><img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"></p>"
+        ]
+      },
+      {
+        "term": "commonvault",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout bigedpauprof1983/commonvault ★515 (515/day)"
+        ],
+        "examples": [
+          "bigedpauprof1983/commonvault: <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p"
+        ],
+        "variants": [
+          "commonvault",
+          "bigedpauprof1983 commonvault"
+        ],
+        "posts": [],
+        "repo": "bigedpauprof1983/commonvault",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "bigedpauprof1983/commonvault: <p align=\"center\"><img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"></p>"
+        ]
+      },
+      {
+        "term": "quadsmith",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout righrasliastif1987/quadsmith ★513 (513/day)"
+        ],
+        "examples": [
+          "righrasliastif1987/quadsmith: <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p"
+        ],
+        "variants": [
+          "quadsmith",
+          "righrasliastif1987 quadsmith"
+        ],
+        "posts": [],
+        "repo": "righrasliastif1987/quadsmith",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "righrasliastif1987/quadsmith: <p align=\"center\"><img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"></p>"
+        ]
+      },
+      {
+        "term": "meshmuse",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout liebridunin1973/meshmuse ★670 (477/day, +235 in a day)"
+        ],
+        "examples": [
+          "liebridunin1973/meshmuse: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in y"
+        ],
+        "variants": [
+          "meshmuse",
+          "liebridunin1973 meshmuse"
+        ],
+        "posts": [],
+        "repo": "liebridunin1973/meshmuse",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "liebridunin1973/meshmuse: 面向 Blender 的 AI 助手与 MCP 桥接工具：可与本地或云端模型对话，让模型在 Blender 中创建对象、材质和灯光"
+        ]
+      },
+      {
+        "term": "skupriienko",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 68 places (×59.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.aihlp",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 13 places (×13.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "allahub",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.aihlp allahub",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "beat",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "gate",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×6.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.aihlp ha2ah",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "kelin",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "kelin studio",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "beatapi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "happywan",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "borgels",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors dev.workers.pomlabs.pom",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.4)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.sofrosine.agents",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.m1vj",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.m1vj",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "amacunia",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "m1vj",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.hasdata",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "hasdata",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "preflight",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "ha2ah singapore",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "sentinelle",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "amacunia sentinelle",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "damir",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-08_morning",
     "date": "2026-12-08",
     "slot": "morning",
