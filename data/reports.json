@@ -1,5 +1,804 @@
 [
   {
+    "id": "2026-12-09_morning",
+    "date": "2026-12-09",
+    "slot": "morning",
+    "label": "2026-12-09 早场 (10:00)",
+    "breakouts": 15,
+    "new_breakouts": 3,
+    "leads": 28,
+    "max_velocity": 3360,
+    "max_velocity_repo": "larpcity/larp",
+    "repos": [
+      {
+        "repo": "larpcity/larp",
+        "owner": "larpcity",
+        "name": "larp",
+        "stars": 12158,
+        "velocity": 3360,
+        "delta": 1709,
+        "age_days": 3.6,
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
+        "new": false,
+        "zh_description": "larp（CNF Build）——GPL-3.0-or-later 许可的 Xbox Series 到 Windows D3D12 兼容层源码（提交版本 1c2a608）。不含游戏文件",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "wrong-nebula/sculta",
+        "owner": "wrong-nebula",
+        "name": "sculta",
+        "stars": 14038,
+        "velocity": 2219,
+        "delta": 688,
+        "age_days": 6.3,
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
+        "new": false,
+        "zh_description": "一个体积仅 1.2 MB、基于纯 Rust 的 3D 建模引擎，专为 AI 智能体打造，可作为 headless Blender 的独立替代方案：支持 B-rep 建模，并提供 CLI。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "HKUDS/Game-Anything",
+        "owner": "HKUDS",
+        "name": "Game-Anything",
+        "stars": 3594,
+        "velocity": 1254,
+        "delta": 454,
+        "age_days": 2.9,
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "new": false,
+        "zh_description": "Game-Anything：玩遍游戏，学尽万物。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "mxhm11cr/WSM",
+        "owner": "mxhm11cr",
+        "name": "WSM",
+        "stars": 5790,
+        "velocity": 861,
+        "delta": 367,
+        "age_days": 6.7,
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "new": false,
+        "zh_description": "在 Windows 桌面端运行 macOS 应用，支持后台运行时和集成式应用窗口",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "RitOnchain/awesome-claude-trading",
+        "owner": "RitOnchain",
+        "name": "awesome-claude-trading",
+        "stars": 832,
+        "velocity": 832,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Curated list of awesome Claude trading resources.",
+        "new": true,
+        "variants": [
+          "awesome claude trading",
+          "ritonchain awesome claude trading",
+          "venus awesome claude trading"
+        ],
+        "zh_description": "精选的 Claude 交易资源大全。",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "sai2fast/zword",
+        "owner": "sai2fast",
+        "name": "zword",
+        "stars": 1315,
+        "velocity": 733,
+        "delta": 542,
+        "age_days": 1.8,
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o",
+        "new": false,
+        "zh_description": "专为 AI 智能体打造的逆向工程引擎。几秒内即可反编译整个二进制文件；每个答案均有 o 作为依据",
+        "tags": [
+          "全部",
+          "智能体/Agent",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "agent",
+          "ui"
+        ]
+      },
+      {
+        "repo": "nvdriver/nvdriver",
+        "owner": "nvdriver",
+        "name": "nvdriver",
+        "stars": 7744,
+        "velocity": 690,
+        "delta": 86,
+        "age_days": 11.2,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "MiniMax-AI/MFlashKV",
+        "owner": "MiniMax-AI",
+        "name": "MFlashKV",
+        "stars": 2394,
+        "velocity": 626,
+        "delta": 306,
+        "age_days": 3.8,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "bunnymarcus/nano-banana-3-api",
+        "owner": "bunnymarcus",
+        "name": "nano-banana-3-api",
+        "stars": 626,
+        "velocity": 626,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran",
+        "new": true,
+        "variants": [
+          "nano banana 3 api",
+          "bunnymarcus nano banana 3 api"
+        ],
+        "zh_description": "🍌👉 Nano Banana 3 API——适用于 Gemini Nano Banana 3、Nano Banana Pro 和 Nano Banana 2.1 的 Python、Node.js 与 cURL 客户端。Tran",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "shengshu-ai/Vidu-S3",
+        "owner": "shengshu-ai",
+        "name": "Vidu-S3",
+        "stars": 877,
+        "velocity": 564,
+        "delta": 311,
+        "age_days": 1.6,
+        "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+        "new": false,
+        "zh_description": "Vidu S3 的开源代码仓库：实时交互、编辑以及代码驱动的游戏体验。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "alesha-pro/llm.asm",
+        "owner": "alesha-pro",
+        "name": "llm.asm",
+        "stars": 6749,
+        "velocity": 490,
+        "delta": 93,
+        "age_days": 13.8,
+        "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
+        "new": false,
+        "zh_description": "不止 Linux、CUDA 和操作系统：这是一套裸机 UEFI Ring-0 自我进化 AI OS，可在单张 RTX 3090 上运行 Qwen4-35B-A3B",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "openai/mcpfs",
+        "owner": "openai",
+        "name": "mcpfs",
+        "stars": 3329,
+        "velocity": 467,
+        "delta": 238,
+        "age_days": 7.1,
+        "description": "MCP Filesystem Tools",
+        "new": false,
+        "zh_description": "MCP 文件系统工具",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "nexu-io/opengame",
+        "owner": "nexu-io",
+        "name": "opengame",
+        "stars": 6279,
+        "velocity": 460,
+        "delta": 102,
+        "age_days": 13.6,
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
+        "new": false,
+        "zh_description": "The Super Game Agent — 用 AI 打造你的首款 10 万美元游戏。支持 Unity 和 Unreal，兼容 20 多种编程智能体（Claude Code、Codex、Dee",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "atomsprout/vphone-windows",
+        "owner": "atomsprout",
+        "name": "vphone-windows",
+        "stars": 1297,
+        "velocity": 436,
+        "delta": 141,
+        "age_days": 3.0,
+        "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+        "new": false,
+        "zh_description": "在 x86-64 Windows 上以窗口化应用运行完整版 iOS：基于 QEMU 模拟虚拟 iPhone，并通过 Vulkan 实现 GPU 渲染。",
+        "tags": [
+          "全部",
+          "视觉/UI",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "ui",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "QwinkleTee/fastsh",
+        "owner": "QwinkleTee",
+        "name": "fastsh",
+        "stars": 874,
+        "velocity": 329,
+        "delta": 423,
+        "age_days": 2.7,
+        "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+        "new": true,
+        "variants": [
+          "fastsh",
+          "qwinkletee fastsh"
+        ],
+        "zh_description": "轻量级原生 Windows 10/11 命令运行器、智能网页提炼工具及 MCP 服务器，全部封装于一个独立的 Rust .exe 文件中。",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "ui"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "awesome claude trading",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout RitOnchain/awesome-claude-trading ★832 (832/day)"
+        ],
+        "examples": [
+          "RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resources."
+        ],
+        "variants": [
+          "awesome claude trading",
+          "ritonchain awesome claude trading",
+          "venus awesome claude trading"
+        ],
+        "posts": [],
+        "repo": "RitOnchain/awesome-claude-trading",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "RitOnchain/awesome-claude-trading: 精选的 Claude 交易资源大全。"
+        ]
+      },
+      {
+        "term": "nano banana 3 api",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout bunnymarcus/nano-banana-3-api ★626 (626/day)"
+        ],
+        "examples": [
+          "bunnymarcus/nano-banana-3-api: 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran"
+        ],
+        "variants": [
+          "nano banana 3 api",
+          "bunnymarcus nano banana 3 api"
+        ],
+        "posts": [],
+        "repo": "bunnymarcus/nano-banana-3-api",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "bunnymarcus/nano-banana-3-api: 🍌👉 Nano Banana 3 API——适用于 Gemini Nano Banana 3、Nano Banana Pro 和 Nano Banana 2.1 的 Python、Node.js 与 cURL 客户端。Tran"
+        ]
+      },
+      {
+        "term": "fastsh",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout QwinkleTee/fastsh ★874 (329/day, +423 in a day)"
+        ],
+        "examples": [
+          "QwinkleTee/fastsh: Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
+        ],
+        "variants": [
+          "fastsh",
+          "qwinkletee fastsh"
+        ],
+        "posts": [],
+        "repo": "QwinkleTee/fastsh",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "QwinkleTee/fastsh: 轻量级原生 Windows 10/11 命令运行器、智能网页提炼工具及 MCP 服务器，全部封装于一个独立的 Rust .exe 文件中。"
+        ]
+      },
+      {
+        "term": "cloudcorprecords",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 55 places (×13.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "records",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 55 places (×12.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "corp",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 55 places (×12.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "tools.agos",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×11.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors tools.agos",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×11.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "neo2ghost",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×10.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "programmable",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×7.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "cloud",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 58 places (×7.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.gewenbo01",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.gewenbo01 debug",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.insanedevhq",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.insanedevhq",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "contentwriterco",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "writerco",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "launch",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×5.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.drix93",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "andyluu98",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "debug",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×4.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "guides",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "exactjson",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.exactjsondev exactjson",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.exactjsondev",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "diamond",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "deals",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×3.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "latam",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-08_evening",
     "date": "2026-12-08",
     "slot": "evening",
