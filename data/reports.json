@@ -1,5 +1,608 @@
 [
   {
+    "id": "2026-12-10_morning",
+    "date": "2026-12-10",
+    "slot": "morning",
+    "label": "2026-12-10 早场 (10:00)",
+    "breakouts": 15,
+    "new_breakouts": 7,
+    "leads": 11,
+    "max_velocity": 3083,
+    "max_velocity_repo": "larpcity/larp",
+    "repos": [
+      {
+        "repo": "larpcity/larp",
+        "owner": "larpcity",
+        "name": "larp",
+        "stars": 14240,
+        "velocity": 3083,
+        "delta": 1166,
+        "age_days": 4.6,
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
+        "new": false,
+        "zh_description": "larp（CNF Build）——GPL-3.0-or-later 许可的 Xbox Series 到 Windows D3D12 兼容层源码（提交版本 1c2a608）。不含游戏文件",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "RitOnchain/awesome-claude-trading",
+        "owner": "RitOnchain",
+        "name": "awesome-claude-trading",
+        "stars": 3728,
+        "velocity": 2287,
+        "delta": 1477,
+        "age_days": 1.6,
+        "description": "Curated list of awesome Claude trading resources.",
+        "new": false,
+        "zh_description": "精选的 Claude 交易资源大全。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "wrong-nebula/sculta",
+        "owner": "wrong-nebula",
+        "name": "sculta",
+        "stars": 15998,
+        "velocity": 2183,
+        "delta": 1352,
+        "age_days": 7.3,
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
+        "new": false,
+        "zh_description": "一个体积仅 1.2 MB、基于纯 Rust 的 3D 建模引擎，专为 AI 智能体打造，可作为 headless Blender 的独立替代方案：支持 B-rep 建模，并提供 CLI。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "tiann/iDroid",
+        "owner": "tiann",
+        "name": "iDroid",
+        "stars": 1633,
+        "velocity": 1633,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "",
+        "new": true,
+        "variants": [
+          "idroid",
+          "tiann idroid",
+          "weishu idroid"
+        ],
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "HKUDS/Game-Anything",
+        "owner": "HKUDS",
+        "name": "Game-Anything",
+        "stars": 4796,
+        "velocity": 1240,
+        "delta": 923,
+        "age_days": 3.9,
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "new": false,
+        "zh_description": "Game-Anything：玩遍游戏，学尽万物。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "Covex-Code/covex-neuron",
+        "owner": "Covex-Code",
+        "name": "covex-neuron",
+        "stars": 2395,
+        "velocity": 533,
+        "delta": 1135,
+        "age_days": 4.5,
+        "description": "",
+        "new": true,
+        "variants": [
+          "covex neuron",
+          "covex-code covex neuron",
+          "covex covex neuron"
+        ],
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "mxhm11cr/WSM",
+        "owner": "mxhm11cr",
+        "name": "WSM",
+        "stars": 6567,
+        "velocity": 850,
+        "delta": 366,
+        "age_days": 7.7,
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "new": false,
+        "zh_description": "在 Windows 桌面端运行 macOS 应用，支持后台运行时和集成式应用窗口",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "sai2fast/zword",
+        "owner": "sai2fast",
+        "name": "zword",
+        "stars": 1846,
+        "velocity": 661,
+        "delta": 229,
+        "age_days": 2.8,
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o",
+        "new": false,
+        "zh_description": "专为 AI 智能体打造的逆向工程引擎。几秒内即可反编译整个二进制文件；每个答案均有 o 作为依据",
+        "tags": [
+          "全部",
+          "智能体/Agent",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "agent",
+          "ui"
+        ]
+      },
+      {
+        "repo": "bunnymarcus/nano-banana-3-api",
+        "owner": "bunnymarcus",
+        "name": "nano-banana-3-api",
+        "stars": 801,
+        "velocity": 653,
+        "delta": 24,
+        "age_days": 1.2,
+        "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran",
+        "new": false,
+        "zh_description": "🍌👉 Nano Banana 3 API——适用于 Gemini Nano Banana 3、Nano Banana Pro 和 Nano Banana 2.1 的 Python、Node.js 与 cURL 客户端。Tran",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "nvdriver/nvdriver",
+        "owner": "nvdriver",
+        "name": "nvdriver",
+        "stars": 7843,
+        "velocity": 642,
+        "delta": 54,
+        "age_days": 12.2,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "BladesmithNote/DolphinPro",
+        "owner": "BladesmithNote",
+        "name": "DolphinPro",
+        "stars": 595,
+        "velocity": 595,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Unofficial enhanced Windows build of Dolphin Emulator for GameCube and Wii, with performance tweaks, an installer and a ",
+        "new": true,
+        "variants": [
+          "dolphinpro",
+          "bladesmithnote dolphinpro"
+        ],
+        "zh_description": "非官方的 Dolphin Emulator（GameCube 和 Wii 模拟器）增强版 Windows 构建，包含性能优化、安装程序和",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "ui"
+        ]
+      },
+      {
+        "repo": "fiendpelicanmarch/OllamaDesktop",
+        "owner": "fiendpelicanmarch",
+        "name": "OllamaDesktop",
+        "stars": 592,
+        "velocity": 592,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+        "new": true,
+        "variants": [
+          "ollamadesktop",
+          "fiendpelicanmarch ollamadesktop"
+        ],
+        "zh_description": "Ollama 的 Windows 桌面界面，支持本地大语言模型聊天、模型管理、对话历史和便携模式。",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "RapidMartinRenew/XMRigEnhanced",
+        "owner": "RapidMartinRenew",
+        "name": "XMRigEnhanced",
+        "stars": 589,
+        "velocity": 589,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Windows distribution of the XMRig CPU miner with a configuration helper, installer and portable package, focused on Mone",
+        "new": true,
+        "variants": [
+          "xmrigenhanced",
+          "rapidmartinrenew xmrigenhanced"
+        ],
+        "zh_description": "XMRig CPU 挖矿程序的 Windows 发行版，包含配置助手、安装程序和便携版软件包，专注于 Mone",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "RollerWarehouse/YuzuEnhanced",
+        "owner": "RollerWarehouse",
+        "name": "YuzuEnhanced",
+        "stars": 588,
+        "velocity": 588,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Unofficial enhanced Windows build of the Yuzu Nintendo Switch emulator with performance optimizations, graphics presets ",
+        "new": true,
+        "variants": [
+          "yuzuenhanced",
+          "rollerwarehouse yuzuenhanced"
+        ],
+        "zh_description": "非官方的 Yuzu Nintendo Switch 模拟器增强版 Windows 构建，包含性能优化和画质预设",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "视觉/UI",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "ui",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "swarmbaserecord93/FreqtradeEnhanced",
+        "owner": "swarmbaserecord93",
+        "name": "FreqtradeEnhanced",
+        "stars": 587,
+        "velocity": 587,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Unofficial self-contained Windows distribution of the Freqtrade crypto trading bot, with a web UI, FreqAI, sample strate",
+        "new": true,
+        "variants": [
+          "freqtradeenhanced",
+          "swarmbaserecord93 freqtradeenhanced"
+        ],
+        "zh_description": "Freqtrade 加密货币交易机器人的非官方独立 Windows 发行版，包含 Web UI、FreqAI 和示例策略",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "智能体/Agent",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "agent",
+          "ui"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "ideogram 4.6 dev",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #23"
+        ],
+        "examples": [
+          "ideogram-ai/Ideogram-4.6-dev (image-to-image, ♥293)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "ideogram-ai/Ideogram-4.6-dev (image-to-image, ♥293)"
+        ]
+      },
+      {
+        "term": "kairos3.2",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #13"
+        ],
+        "examples": [
+          "kairos-agi/Kairos3.2 (static, ♥90)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "kairos-agi/Kairos3.2 (static, ♥90)"
+        ]
+      },
+      {
+        "term": "ideogram 4.6",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #39"
+        ],
+        "examples": [
+          "ideogram-ai/ideogram-4.6 (gradio, ♥20)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "ideogram-ai/ideogram-4.6 (gradio, ♥20)"
+        ]
+      },
+      {
+        "term": "idroid",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout tiann/iDroid ★1633 (1633/day)"
+        ],
+        "examples": [
+          "tiann/iDroid: "
+        ],
+        "variants": [
+          "idroid",
+          "tiann idroid",
+          "weishu idroid"
+        ],
+        "posts": [],
+        "repo": "tiann/iDroid",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "tiann/iDroid: "
+        ]
+      },
+      {
+        "term": "covex neuron",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout Covex-Code/covex-neuron ★2395 (533/day, +1135 in a day)"
+        ],
+        "examples": [
+          "Covex-Code/covex-neuron: "
+        ],
+        "variants": [
+          "covex neuron",
+          "covex-code covex neuron",
+          "covex covex neuron"
+        ],
+        "posts": [],
+        "repo": "Covex-Code/covex-neuron",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "Covex-Code/covex-neuron: "
+        ]
+      },
+      {
+        "term": "dolphinpro",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout BladesmithNote/DolphinPro ★595 (595/day)"
+        ],
+        "examples": [
+          "BladesmithNote/DolphinPro: Unofficial enhanced Windows build of Dolphin Emulator for GameCube and Wii, with performance tweaks, an installer and a "
+        ],
+        "variants": [
+          "dolphinpro",
+          "bladesmithnote dolphinpro"
+        ],
+        "posts": [],
+        "repo": "BladesmithNote/DolphinPro",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "BladesmithNote/DolphinPro: 非官方的 Dolphin Emulator（GameCube 和 Wii 模拟器）增强版 Windows 构建，包含性能优化、安装程序和"
+        ]
+      },
+      {
+        "term": "ollamadesktop",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout fiendpelicanmarch/OllamaDesktop ★592 (592/day)"
+        ],
+        "examples": [
+          "fiendpelicanmarch/OllamaDesktop: Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode."
+        ],
+        "variants": [
+          "ollamadesktop",
+          "fiendpelicanmarch ollamadesktop"
+        ],
+        "posts": [],
+        "repo": "fiendpelicanmarch/OllamaDesktop",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "fiendpelicanmarch/OllamaDesktop: Ollama 的 Windows 桌面界面，支持本地大语言模型聊天、模型管理、对话历史和便携模式。"
+        ]
+      },
+      {
+        "term": "xmrigenhanced",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout RapidMartinRenew/XMRigEnhanced ★589 (589/day)"
+        ],
+        "examples": [
+          "RapidMartinRenew/XMRigEnhanced: Windows distribution of the XMRig CPU miner with a configuration helper, installer and portable package, focused on Mone"
+        ],
+        "variants": [
+          "xmrigenhanced",
+          "rapidmartinrenew xmrigenhanced"
+        ],
+        "posts": [],
+        "repo": "RapidMartinRenew/XMRigEnhanced",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "RapidMartinRenew/XMRigEnhanced: XMRig CPU 挖矿程序的 Windows 发行版，包含配置助手、安装程序和便携版软件包，专注于 Mone"
+        ]
+      },
+      {
+        "term": "yuzuenhanced",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout RollerWarehouse/YuzuEnhanced ★588 (588/day)"
+        ],
+        "examples": [
+          "RollerWarehouse/YuzuEnhanced: Unofficial enhanced Windows build of the Yuzu Nintendo Switch emulator with performance optimizations, graphics presets "
+        ],
+        "variants": [
+          "yuzuenhanced",
+          "rollerwarehouse yuzuenhanced"
+        ],
+        "posts": [],
+        "repo": "RollerWarehouse/YuzuEnhanced",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "RollerWarehouse/YuzuEnhanced: 非官方的 Yuzu Nintendo Switch 模拟器增强版 Windows 构建，包含性能优化和画质预设"
+        ]
+      },
+      {
+        "term": "freqtradeenhanced",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout swarmbaserecord93/FreqtradeEnhanced ★587 (587/day)"
+        ],
+        "examples": [
+          "swarmbaserecord93/FreqtradeEnhanced: Unofficial self-contained Windows distribution of the Freqtrade crypto trading bot, with a web UI, FreqAI, sample strate"
+        ],
+        "variants": [
+          "freqtradeenhanced",
+          "swarmbaserecord93 freqtradeenhanced"
+        ],
+        "posts": [],
+        "repo": "swarmbaserecord93/FreqtradeEnhanced",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "swarmbaserecord93/FreqtradeEnhanced: Freqtrade 加密货币交易机器人的非官方独立 Windows 发行版，包含 Web UI、FreqAI 和示例策略"
+        ]
+      },
+      {
+        "term": "video",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×2.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-09_evening",
     "date": "2026-12-09",
     "slot": "evening",
