@@ -1,5 +1,814 @@
 [
   {
+    "id": "2026-12-10_evening",
+    "date": "2026-12-10",
+    "slot": "evening",
+    "label": "2026-12-10 晚场 (19:00)",
+    "breakouts": 15,
+    "new_breakouts": 3,
+    "leads": 28,
+    "max_velocity": 3232,
+    "max_velocity_repo": "tiann/iDroid",
+    "repos": [
+      {
+        "repo": "tiann/iDroid",
+        "owner": "tiann",
+        "name": "iDroid",
+        "stars": 3232,
+        "velocity": 3232,
+        "delta": 1599,
+        "age_days": 1.0,
+        "description": "Open an app. You're in iOS.",
+        "new": false,
+        "zh_description": "打开一款应用，即刻进入 iOS。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "larpcity/larp",
+        "owner": "larpcity",
+        "name": "larp",
+        "stars": 14987,
+        "velocity": 3001,
+        "delta": 747,
+        "age_days": 5.0,
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
+        "new": false,
+        "zh_description": "larp（CNF Build）——GPL-3.0-or-later 许可的 Xbox Series 到 Windows D3D12 兼容层源码（提交版本 1c2a608）。不含游戏文件",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "wrong-nebula/sculta",
+        "owner": "wrong-nebula",
+        "name": "sculta",
+        "stars": 16578,
+        "velocity": 2152,
+        "delta": 580,
+        "age_days": 7.7,
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
+        "new": false,
+        "zh_description": "一个体积仅 1.2 MB、基于纯 Rust 的 3D 建模引擎，专为 AI 智能体打造，可作为 headless Blender 的独立替代方案：支持 B-rep 建模，并提供 CLI。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "RitOnchain/awesome-claude-trading",
+        "owner": "RitOnchain",
+        "name": "awesome-claude-trading",
+        "stars": 4056,
+        "velocity": 2023,
+        "delta": 328,
+        "age_days": 2.0,
+        "description": "Curated list of awesome Claude trading resources.",
+        "new": false,
+        "zh_description": "精选的 Claude 交易资源大全。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "51bodila/quant-trading-math",
+        "owner": "51bodila",
+        "name": "quant-trading-math",
+        "stars": 1691,
+        "velocity": 1691,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
+        "new": true,
+        "variants": [
+          "quant trading math",
+          "51bodila quant trading math",
+          "bodila quant trading math"
+        ],
+        "zh_description": "量化交易机器人背后的数学原理：10 个层级、50 个公式，以及 148 个经过测试、可用于任意交易系统的 Python 函数。面试",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "HKUDS/Game-Anything",
+        "owner": "HKUDS",
+        "name": "Game-Anything",
+        "stars": 5514,
+        "velocity": 1300,
+        "delta": 718,
+        "age_days": 4.2,
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "new": false,
+        "zh_description": "Game-Anything：玩遍游戏，学尽万物。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "Misakago/langcore-live2d-studio",
+        "owner": "Misakago",
+        "name": "langcore-live2d-studio",
+        "stars": 1034,
+        "velocity": 1034,
+        "delta": 573,
+        "age_days": 1.0,
+        "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5",
+        "new": true,
+        "variants": [
+          "langcore live2d studio",
+          "misakago langcore live2d studio",
+          "yang langcore live2d studio"
+        ],
+        "zh_description": "面向 LangCore 的零 SDK WebGL2 Live2D 工作室（47 段式 Nano Banana 3 绑定、Physics3、本地 ARKit 52 隐私人脸追踪、5",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "mxhm11cr/WSM",
+        "owner": "mxhm11cr",
+        "name": "WSM",
+        "stars": 6772,
+        "velocity": 836,
+        "delta": 205,
+        "age_days": 8.1,
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "new": false,
+        "zh_description": "在 Windows 桌面端运行 macOS 应用，支持后台运行时和集成式应用窗口",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "facebookresearch/universal-brain",
+        "owner": "facebookresearch",
+        "name": "universal-brain",
+        "stars": 818,
+        "velocity": 764,
+        "delta": 420,
+        "age_days": 1.1,
+        "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+        "new": true,
+        "variants": [
+          "universal brain",
+          "facebookresearch universal brain",
+          "meta universal brain"
+        ],
+        "zh_description": "通用脑模型：单一基础模型，统一处理 EEG、MEG、iEEG、fMRI 和 fNIRS 数据",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "nvdriver/nvdriver",
+        "owner": "nvdriver",
+        "name": "nvdriver",
+        "stars": 7872,
+        "velocity": 625,
+        "delta": 29,
+        "age_days": 12.6,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "sai2fast/zword",
+        "owner": "sai2fast",
+        "name": "zword",
+        "stars": 1979,
+        "velocity": 625,
+        "delta": 133,
+        "age_days": 3.2,
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o",
+        "new": false,
+        "zh_description": "专为 AI 智能体打造的逆向工程引擎。几秒内即可反编译整个二进制文件；每个答案均有 o 作为依据",
+        "tags": [
+          "全部",
+          "智能体/Agent",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "agent",
+          "ui"
+        ]
+      },
+      {
+        "repo": "MiniMax-AI/MFlashKV",
+        "owner": "MiniMax-AI",
+        "name": "MFlashKV",
+        "stars": 2772,
+        "velocity": 533,
+        "delta": 113,
+        "age_days": 5.2,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "Covex-Code/covex-neuron",
+        "owner": "Covex-Code",
+        "name": "covex-neuron",
+        "stars": 2591,
+        "velocity": 532,
+        "delta": 196,
+        "age_days": 4.9,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "bunnymarcus/nano-banana-3-api",
+        "owner": "bunnymarcus",
+        "name": "nano-banana-3-api",
+        "stars": 802,
+        "velocity": 501,
+        "delta": 1,
+        "age_days": 1.6,
+        "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran",
+        "new": false,
+        "zh_description": "🍌👉 Nano Banana 3 API——适用于 Gemini Nano Banana 3、Nano Banana Pro 和 Nano Banana 2.1 的 Python、Node.js 与 cURL 客户端。Tran",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "QwinkleTee/fastsh",
+        "owner": "QwinkleTee",
+        "name": "fastsh",
+        "stars": 1773,
+        "velocity": 440,
+        "delta": 139,
+        "age_days": 4.0,
+        "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+        "new": false,
+        "zh_description": "轻量级原生 Windows 10/11 命令运行器、智能网页提炼工具及 MCP 服务器，全部封装于一个独立的 Rust .exe 文件中。",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "quant trading math",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout 51bodila/quant-trading-math ★1691 (1691/day)"
+        ],
+        "examples": [
+          "51bodila/quant-trading-math: The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie"
+        ],
+        "variants": [
+          "quant trading math",
+          "51bodila quant trading math",
+          "bodila quant trading math"
+        ],
+        "posts": [],
+        "repo": "51bodila/quant-trading-math",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "51bodila/quant-trading-math: 量化交易机器人背后的数学原理：10 个层级、50 个公式，以及 148 个经过测试、可用于任意交易系统的 Python 函数。面试"
+        ]
+      },
+      {
+        "term": "langcore live2d studio",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout Misakago/langcore-live2d-studio ★1034 (1034/day, +573 in a day)"
+        ],
+        "examples": [
+          "Misakago/langcore-live2d-studio: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5"
+        ],
+        "variants": [
+          "langcore live2d studio",
+          "misakago langcore live2d studio",
+          "yang langcore live2d studio"
+        ],
+        "posts": [],
+        "repo": "Misakago/langcore-live2d-studio",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "Misakago/langcore-live2d-studio: 面向 LangCore 的零 SDK WebGL2 Live2D 工作室（47 段式 Nano Banana 3 绑定、Physics3、本地 ARKit 52 隐私人脸追踪、5"
+        ]
+      },
+      {
+        "term": "universal brain",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout facebookresearch/universal-brain ★818 (764/day, +420 in a day)"
+        ],
+        "examples": [
+          "facebookresearch/universal-brain: Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS"
+        ],
+        "variants": [
+          "universal brain",
+          "facebookresearch universal brain",
+          "meta universal brain"
+        ],
+        "posts": [],
+        "repo": "facebookresearch/universal-brain",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "facebookresearch/universal-brain: 通用脑模型：单一基础模型，统一处理 EEG、MEG、iEEG、fMRI 和 fNIRS 数据"
+        ]
+      },
+      {
+        "term": "connectors io.github.gewenbo01",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 17 places (×15.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.gewenbo01 debug",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 17 places (×15.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "ontechnologyco",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×11.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "startups",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×9.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "debug",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 19 places (×9.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "telemetry labs",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors actor.apify.b2b",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "actor.apify.b2b telemetry",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "technology",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.orion",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.orion",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.orion bridge",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "colorado startups",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.colorado",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.colorado",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.colorado startups",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "aisles",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "b2b",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.adspirer",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "com.aislesinventory",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.aislesinventory",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.scrapebenchhq",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.scrapebenchhq",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "kukrejaagirish",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "compliance labs",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-10_morning",
     "date": "2026-12-10",
     "slot": "morning",
