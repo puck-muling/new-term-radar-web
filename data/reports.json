@@ -1,5 +1,846 @@
 [
   {
+    "id": "2026-12-11_morning",
+    "date": "2026-12-11",
+    "slot": "morning",
+    "label": "2026-12-11 早场 (10:00)",
+    "breakouts": 15,
+    "new_breakouts": 4,
+    "leads": 29,
+    "max_velocity": 3242,
+    "max_velocity_repo": "tiann/iDroid",
+    "repos": [
+      {
+        "repo": "tiann/iDroid",
+        "owner": "tiann",
+        "name": "iDroid",
+        "stars": 5015,
+        "velocity": 3242,
+        "delta": 1783,
+        "age_days": 1.5,
+        "description": "Open an app. You're in iOS.",
+        "new": false,
+        "zh_description": "打开一款应用，即刻进入 iOS。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "larpcity/larp",
+        "owner": "larpcity",
+        "name": "larp",
+        "stars": 15637,
+        "velocity": 2783,
+        "delta": 650,
+        "age_days": 5.6,
+        "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+        "new": false,
+        "zh_description": "LarpCity 主仓库。只读镜像：git.larpcity.xyz/larpcity/larp",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "51bodila/quant-trading-math",
+        "owner": "51bodila",
+        "name": "quant-trading-math",
+        "stars": 3045,
+        "velocity": 2615,
+        "delta": 1354,
+        "age_days": 1.2,
+        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
+        "new": false,
+        "zh_description": "量化交易机器人背后的数学原理：10 个层级、50 个公式，以及 148 个经过测试、可用于任意交易系统的 Python 函数。面试",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "wrong-nebula/sculta",
+        "owner": "wrong-nebula",
+        "name": "sculta",
+        "stars": 17523,
+        "velocity": 2104,
+        "delta": 945,
+        "age_days": 8.3,
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
+        "new": false,
+        "zh_description": "一个体积仅 1.2 MB、基于纯 Rust 的 3D 建模引擎，专为 AI 智能体打造，可作为 headless Blender 的独立替代方案：支持 B-rep 建模，并提供 CLI。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "RitOnchain/awesome-claude-trading",
+        "owner": "RitOnchain",
+        "name": "awesome-claude-trading",
+        "stars": 4208,
+        "velocity": 1600,
+        "delta": 152,
+        "age_days": 2.6,
+        "description": "Curated list of awesome Claude trading resources.",
+        "new": false,
+        "zh_description": "精选的 Claude 交易资源大全。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "51bodila/all-uncensored-ai",
+        "owner": "51bodila",
+        "name": "all-uncensored-ai",
+        "stars": 1390,
+        "velocity": 1390,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
+        "new": true,
+        "variants": [
+          "all uncensored ai",
+          "51bodila all uncensored ai",
+          "bodila all uncensored ai"
+        ],
+        "zh_description": "在电脑或手机上运行你自己的无审查 AI。只需一条命令即可检查设备、选出排名最高的模型并完成安装",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "HKUDS/Game-Anything",
+        "owner": "HKUDS",
+        "name": "Game-Anything",
+        "stars": 5834,
+        "velocity": 1199,
+        "delta": 320,
+        "age_days": 4.9,
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "new": false,
+        "zh_description": "Game-Anything：玩遍游戏，学尽万物。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "Misakago/langcore-live2d-studio",
+        "owner": "Misakago",
+        "name": "langcore-live2d-studio",
+        "stars": 1738,
+        "velocity": 1106,
+        "delta": 704,
+        "age_days": 1.6,
+        "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5",
+        "new": false,
+        "zh_description": "面向 LangCore 的零 SDK WebGL2 Live2D 工作室（47 段式 Nano Banana 3 绑定、Physics3、本地 ARKit 52 隐私人脸追踪、5",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "mxhm11cr/WSM",
+        "owner": "mxhm11cr",
+        "name": "WSM",
+        "stars": 6956,
+        "velocity": 797,
+        "delta": 184,
+        "age_days": 8.7,
+        "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwardin",
+        "new": false,
+        "zh_description": "在 Windows 上以独立窗口运行 macOS 应用。WSM 负责运行时管理，并支持 Xcode、iOS Simulator 和 USB 设备转发",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "anomalyco/tear",
+        "owner": "anomalyco",
+        "name": "tear",
+        "stars": 796,
+        "velocity": 796,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Deterministic simulation and model-based testing. Verify your code.",
+        "new": true,
+        "variants": [
+          "tear",
+          "anomalyco tear",
+          "anomaly tear"
+        ],
+        "zh_description": "确定性仿真与基于模型的测试。验证你的代码。",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "skuza-oss/vodka",
+        "owner": "skuza-oss",
+        "name": "vodka",
+        "stars": 1283,
+        "velocity": 306,
+        "delta": 661,
+        "age_days": 4.2,
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
+        "new": true,
+        "variants": [
+          "vodka",
+          "skuza-oss vodka",
+          "skuza vodka"
+        ],
+        "zh_description": "VODKA——由 skuza 打造的高性能 Windows D3D12 Xbox Series 兼容层及桌面启动器。社区：https:/",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "facebookresearch/universal-brain",
+        "owner": "facebookresearch",
+        "name": "universal-brain",
+        "stars": 1112,
+        "velocity": 656,
+        "delta": 294,
+        "age_days": 1.7,
+        "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+        "new": false,
+        "zh_description": "通用脑模型：单一基础模型，统一处理 EEG、MEG、iEEG、fMRI 和 fNIRS 数据",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "QwenLM/Qwen-SVG",
+        "owner": "QwenLM",
+        "name": "Qwen-SVG",
+        "stars": 1510,
+        "velocity": 606,
+        "delta": null,
+        "age_days": 2.5,
+        "description": "",
+        "new": true,
+        "variants": [
+          "qwen svg",
+          "qwenlm qwen svg",
+          "qwen qwen svg"
+        ],
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "nvdriver/nvdriver",
+        "owner": "nvdriver",
+        "name": "nvdriver",
+        "stars": 7953,
+        "velocity": 602,
+        "delta": 81,
+        "age_days": 13.2,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "sai2fast/zword",
+        "owner": "sai2fast",
+        "name": "zword",
+        "stars": 2195,
+        "velocity": 579,
+        "delta": 216,
+        "age_days": 3.8,
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o",
+        "new": false,
+        "zh_description": "专为 AI 智能体打造的逆向工程引擎。几秒内即可反编译整个二进制文件；每个答案均有 o 作为依据",
+        "tags": [
+          "全部",
+          "智能体/Agent",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "agent",
+          "ui"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "all uncensored ai",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout 51bodila/all-uncensored-ai ★1390 (1390/day)"
+        ],
+        "examples": [
+          "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs "
+        ],
+        "variants": [
+          "all uncensored ai",
+          "51bodila all uncensored ai",
+          "bodila all uncensored ai"
+        ],
+        "posts": [],
+        "repo": "51bodila/all-uncensored-ai",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "51bodila/all-uncensored-ai: 在电脑或手机上运行你自己的无审查 AI。只需一条命令即可检查设备、选出排名最高的模型并完成安装"
+        ]
+      },
+      {
+        "term": "tear",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout anomalyco/tear ★796 (796/day)"
+        ],
+        "examples": [
+          "anomalyco/tear: Deterministic simulation and model-based testing. Verify your code."
+        ],
+        "variants": [
+          "tear",
+          "anomalyco tear",
+          "anomaly tear"
+        ],
+        "posts": [],
+        "repo": "anomalyco/tear",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "anomalyco/tear: 确定性仿真与基于模型的测试。验证你的代码。"
+        ]
+      },
+      {
+        "term": "vodka",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout skuza-oss/vodka ★1283 (306/day, +661 in a day)"
+        ],
+        "examples": [
+          "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/"
+        ],
+        "variants": [
+          "vodka",
+          "skuza-oss vodka",
+          "skuza vodka"
+        ],
+        "posts": [],
+        "repo": "skuza-oss/vodka",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "skuza-oss/vodka: VODKA——由 skuza 打造的高性能 Windows D3D12 Xbox Series 兼容层及桌面启动器。社区：https:/"
+        ]
+      },
+      {
+        "term": "qwen svg",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout QwenLM/Qwen-SVG ★1510 (606/day)"
+        ],
+        "examples": [
+          "QwenLM/Qwen-SVG: "
+        ],
+        "variants": [
+          "qwen svg",
+          "qwenlm qwen svg",
+          "qwen qwen svg"
+        ],
+        "posts": [],
+        "repo": "QwenLM/Qwen-SVG",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "QwenLM/Qwen-SVG: "
+        ]
+      },
+      {
+        "term": "connectors org.nodexi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 53 places (×53.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "app.universalmcp",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 25 places (×20.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors app.universalmcp",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 25 places (×20.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "ha2ah",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×10.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.aihlp ha2ah",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×10.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.aihlp",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×10.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "cloudcorprecords",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 45 places (×9.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "records",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 45 places (×8.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "corp",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 45 places (×8.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.evalmatch",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×7.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "site",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 41 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "apiflow studio",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.ticmtack",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "ysnecos",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "cloud",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 49 places (×5.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "parts",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.2)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "minjuuuun",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "dnoe",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "memoir",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "ontechnologyco",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.usefulapi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 46 places (×4.4)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "citation",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "com.certocrates",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.certocrates",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "com.toolcargo",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-10_evening",
     "date": "2026-12-10",
     "slot": "evening",
