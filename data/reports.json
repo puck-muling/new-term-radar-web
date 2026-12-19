@@ -1,5 +1,766 @@
 [
   {
+    "id": "2026-12-19_evening",
+    "date": "2026-12-19",
+    "slot": "evening",
+    "label": "2026-12-19 晚场 (19:00)",
+    "breakouts": 15,
+    "new_breakouts": 1,
+    "leads": 27,
+    "max_velocity": 8198,
+    "max_velocity_repo": "anthropics/rattle",
+    "repos": [
+      {
+        "repo": "anthropics/rattle",
+        "owner": "anthropics",
+        "name": "rattle",
+        "stars": 14970,
+        "velocity": 8198,
+        "delta": 5637,
+        "age_days": 1.8,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "walidboulanouar/freefall",
+        "owner": "walidboulanouar",
+        "name": "freefall",
+        "stars": 32107,
+        "velocity": 7205,
+        "delta": 1313,
+        "age_days": 4.5,
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
+        "new": false,
+        "zh_description": "开源的 OpenAI Skydive 替代品，排名第一。只需开口，即可轻松操作。适用于 macOS 的语音与屏幕智能体，可搭配任何 mo",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "jonathanmuller/NoModem",
+        "owner": "jonathanmuller",
+        "name": "NoModem",
+        "stars": 3559,
+        "velocity": 1703,
+        "delta": 1017,
+        "age_days": 2.1,
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
+        "new": false,
+        "zh_description": "仅需 5 美元即可用 ESP32-S3 实现 LTE：无需调制解调器芯片，也无需 SIM 卡。通过 SoftSIM，Wi-Fi 无线电可变成一款软件定义 LTE 手机。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "tiann/iDroid",
+        "owner": "tiann",
+        "name": "iDroid",
+        "stars": 16627,
+        "velocity": 1676,
+        "delta": 322,
+        "age_days": 9.9,
+        "description": "Open an app. You're in iOS.",
+        "new": false,
+        "zh_description": "打开一款应用，即刻进入 iOS。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "saadkamal/opensky",
+        "owner": "saadkamal",
+        "name": "opensky",
+        "stars": 5928,
+        "velocity": 1310,
+        "delta": 222,
+        "age_days": 4.5,
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
+        "new": false,
+        "zh_description": "适用于 macOS、Windows 和 Linux 的最佳开源 OpenAI Skydive 替代方案。通过语音或文本控制你的电脑，w",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
+        "owner": "stefaniaeth2",
+        "name": "uncensored-ai-photo-video-generator",
+        "stars": 1177,
+        "velocity": 1177,
+        "delta": 219,
+        "age_days": 1.0,
+        "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it dai",
+        "new": false,
+        "zh_description": "免费生成图像和视频的最佳 AI 工具。效果逼真、生成速度快，已有数百万用户在使用。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "skuza-oss/vodka",
+        "owner": "skuza-oss",
+        "name": "vodka",
+        "stars": 14383,
+        "velocity": 1144,
+        "delta": 257,
+        "age_days": 12.6,
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
+        "new": false,
+        "zh_description": "VODKA——由 skuza 打造的高性能 Windows D3D12 Xbox Series 兼容层及桌面启动器。社区：https:/",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "azakhary/humanoit",
+        "owner": "azakhary",
+        "name": "humanoit",
+        "stars": 3192,
+        "velocity": 843,
+        "delta": 947,
+        "age_days": 3.8,
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "new": false,
+        "zh_description": "开源 3D 角色编辑器，支持身体与面部雕刻、基于发缕的毛发梳理、服装设计及动画制作。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "51bodila/all-uncensored-ai",
+        "owner": "51bodila",
+        "name": "all-uncensored-ai",
+        "stars": 8042,
+        "velocity": 917,
+        "delta": 87,
+        "age_days": 8.8,
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
+        "new": false,
+        "zh_description": "在电脑或手机上运行你自己的无审查 AI。只需一条命令即可检查设备、选出排名最高的模型并完成安装",
+        "tags": [
+          "全部",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "lymvista/DeskDive",
+        "owner": "lymvista",
+        "name": "DeskDive",
+        "stars": 3706,
+        "velocity": 915,
+        "delta": 355,
+        "age_days": 4.1,
+        "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live ",
+        "new": false,
+        "zh_description": "开源 Rust 实现，体积约 17 MB，是 OpenAI Skydive 在 Linux、Windows 和 macOS 上的替代方案。采集延迟低于 6 毫秒，支持 DeepSeek / Gemini Live。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "SirilLM/siri-llm",
+        "owner": "SirilLM",
+        "name": "siri-llm",
+        "stars": 2167,
+        "velocity": 754,
+        "delta": 120,
+        "age_days": 2.9,
+        "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+        "new": false,
+        "zh_description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "pridesupplieradjust/Lossless-Scaling-2026",
+        "owner": "pridesupplieradjust",
+        "name": "Lossless-Scaling-2026",
+        "stars": 683,
+        "velocity": 683,
+        "delta": 301,
+        "age_days": 1.0,
+        "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
+        "new": true,
+        "variants": [
+          "lossless scaling 2026",
+          "pridesupplieradjust lossless scaling 2026"
+        ],
+        "zh_description": "Lossless Scaling 是一款功能全面的图像与视频无损缩放应用，支持多种格式。",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "ui"
+        ]
+      },
+      {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "owner": "51bodila",
+        "name": "101-percent-of-astra-6.3",
+        "stars": 1164,
+        "velocity": 677,
+        "delta": 147,
+        "age_days": 1.7,
+        "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+        "new": false,
+        "zh_description": "解锁 GPT-6.3 Astra 的全部能力，并按照 OpenAI 工程师推荐的方式完成配置。提供完整的 AGENTS.md，一键安装。",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "HKUDS/Game-Anything",
+        "owner": "HKUDS",
+        "name": "Game-Anything",
+        "stars": 8458,
+        "velocity": 639,
+        "delta": 66,
+        "age_days": 13.2,
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "new": false,
+        "zh_description": "Game-Anything：玩遍游戏，学尽万物。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "ACE-Music/ACE-Music-V1-Flash",
+        "owner": "ACE-Music",
+        "name": "ACE-Music-V1-Flash",
+        "stars": 5287,
+        "velocity": 639,
+        "delta": 567,
+        "age_days": 8.3,
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
+        "new": false,
+        "zh_description": "ACE Music V1 Flash：在自己的计算机上将文本生成完整歌曲，流式播放速度比实际播放更快。循环运行的 20 亿参数语言模型",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "nemotron labs cascade 3",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #46"
+        ],
+        "examples": [
+          "nvidia/Nemotron-Labs-Cascade-3-30B-A3B (text-generation, ♥139)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "nvidia/Nemotron-Labs-Cascade-3-30B-A3B (text-generation, ♥139)"
+        ]
+      },
+      {
+        "term": "lossless scaling 2026",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout pridesupplieradjust/Lossless-Scaling-2026 ★683 (683/day, +301 in a day)"
+        ],
+        "examples": [
+          "pridesupplieradjust/Lossless-Scaling-2026: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
+        ],
+        "variants": [
+          "lossless scaling 2026",
+          "pridesupplieradjust lossless scaling 2026"
+        ],
+        "posts": [],
+        "repo": "pridesupplieradjust/Lossless-Scaling-2026",
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "pridesupplieradjust/Lossless-Scaling-2026: Lossless Scaling 是一款功能全面的图像与视频无损缩放应用，支持多种格式。"
+        ]
+      },
+      {
+        "term": "qordjr2037 ctrl",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 24 places (×24.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.benthepythondev00",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 19 places (×16.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.benthepythondev00",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 19 places (×16.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "scraper",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 19 places (×9.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "twinkle",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 9 places (×9.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.claymantwinkle",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.claymantwinkle",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.clayman",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors dev.travelkit",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "dev.messengeragent",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors dev.messengeragent",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "isdou",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "monitor",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×3.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "agy",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×3.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "freight",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "link",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×3.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.gewenbo01",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.gewenbo01 debug",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.gewenbo01",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "powersports",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.himilcapital",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.qrrrn",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "scrt link",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "fozagtx",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "jeronimonunes",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-19_morning",
     "date": "2026-12-19",
     "slot": "morning",
