@@ -1,5 +1,918 @@
 [
   {
+    "id": "2026-12-19_morning",
+    "date": "2026-12-19",
+    "slot": "morning",
+    "label": "2026-12-19 早场 (10:00)",
+    "breakouts": 15,
+    "new_breakouts": 4,
+    "leads": 33,
+    "max_velocity": 7546,
+    "max_velocity_repo": "walidboulanouar/freefall",
+    "repos": [
+      {
+        "repo": "walidboulanouar/freefall",
+        "owner": "walidboulanouar",
+        "name": "freefall",
+        "stars": 30794,
+        "velocity": 7546,
+        "delta": 4623,
+        "age_days": 4.1,
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
+        "new": false,
+        "zh_description": "开源的 OpenAI Skydive 替代品，排名第一。只需开口，即可轻松操作。适用于 macOS 的语音与屏幕智能体，可搭配任何 mo",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "anthropics/rattle",
+        "owner": "anthropics",
+        "name": "rattle",
+        "stars": 9333,
+        "velocity": 6432,
+        "delta": null,
+        "age_days": 1.5,
+        "description": "",
+        "new": true,
+        "variants": [
+          "rattle",
+          "anthropics rattle",
+          "anthropic rattle"
+        ],
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "tiann/iDroid",
+        "owner": "tiann",
+        "name": "iDroid",
+        "stars": 16305,
+        "velocity": 1708,
+        "delta": 739,
+        "age_days": 9.5,
+        "description": "Open an app. You're in iOS.",
+        "new": false,
+        "zh_description": "打开一款应用，即刻进入 iOS。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "jonathanmuller/NoModem",
+        "owner": "jonathanmuller",
+        "name": "NoModem",
+        "stars": 2542,
+        "velocity": 1483,
+        "delta": null,
+        "age_days": 1.7,
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
+        "new": true,
+        "variants": [
+          "nomodem",
+          "jonathanmuller nomodem"
+        ],
+        "zh_description": "仅需 5 美元即可用 ESP32-S3 实现 LTE：无需调制解调器芯片，也无需 SIM 卡。通过 SoftSIM，Wi-Fi 无线电可变成一款软件定义 LTE 手机。",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "saadkamal/opensky",
+        "owner": "saadkamal",
+        "name": "opensky",
+        "stars": 5706,
+        "velocity": 1375,
+        "delta": 824,
+        "age_days": 4.2,
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
+        "new": false,
+        "zh_description": "适用于 macOS、Windows 和 Linux 的最佳开源 OpenAI Skydive 替代方案。通过语音或文本控制你的电脑，w",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "skuza-oss/vodka",
+        "owner": "skuza-oss",
+        "name": "vodka",
+        "stars": 14126,
+        "velocity": 1158,
+        "delta": 792,
+        "age_days": 12.2,
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
+        "new": false,
+        "zh_description": "VODKA——由 skuza 打造的高性能 Windows D3D12 Xbox Series 兼容层及桌面启动器。社区：https:/",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "lymvista/DeskDive",
+        "owner": "lymvista",
+        "name": "DeskDive",
+        "stars": 3351,
+        "velocity": 911,
+        "delta": 1027,
+        "age_days": 3.7,
+        "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live ",
+        "new": false,
+        "zh_description": "开源 Rust 实现，体积约 17 MB，是 OpenAI Skydive 在 Linux、Windows 和 macOS 上的替代方案。采集延迟低于 6 毫秒，支持 DeepSeek / Gemini Live。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
+        "owner": "stefaniaeth2",
+        "name": "uncensored-ai-photo-video-generator",
+        "stars": 958,
+        "velocity": 958,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it dai",
+        "new": true,
+        "variants": [
+          "uncensored ai photo video generator",
+          "stefaniaeth2 uncensored ai photo video generator"
+        ],
+        "zh_description": "免费生成图像和视频的最佳 AI 工具。效果逼真、生成速度快，已有数百万用户在使用。",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "ui"
+        ]
+      },
+      {
+        "repo": "51bodila/all-uncensored-ai",
+        "owner": "51bodila",
+        "name": "all-uncensored-ai",
+        "stars": 7955,
+        "velocity": 947,
+        "delta": 492,
+        "age_days": 8.4,
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
+        "new": false,
+        "zh_description": "在电脑或手机上运行你自己的无审查 AI。只需一条命令即可检查设备、选出排名最高的模型并完成安装",
+        "tags": [
+          "全部",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "ACE-Music/ACE-Music-V1-Flash",
+        "owner": "ACE-Music",
+        "name": "ACE-Music-V1-Flash",
+        "stars": 4720,
+        "velocity": 597,
+        "delta": 839,
+        "age_days": 7.9,
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
+        "new": false,
+        "zh_description": "ACE Music V1 Flash：在自己的计算机上将文本生成完整歌曲，流式播放速度比实际播放更快。循环运行的 20 亿参数语言模型",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "SirilLM/siri-llm",
+        "owner": "SirilLM",
+        "name": "siri-llm",
+        "stars": 2047,
+        "velocity": 819,
+        "delta": 457,
+        "age_days": 2.5,
+        "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+        "new": false,
+        "zh_description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "owner": "51bodila",
+        "name": "101-percent-of-astra-6.3",
+        "stars": 1017,
+        "velocity": 756,
+        "delta": null,
+        "age_days": 1.3,
+        "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+        "new": true,
+        "variants": [
+          "101 percent of astra 6 3",
+          "51bodila 101 percent of astra 6 3",
+          "bodila 101 percent of astra 6 3"
+        ],
+        "zh_description": "解锁 GPT-6.3 Astra 的全部能力，并按照 OpenAI 工程师推荐的方式完成配置。提供完整的 AGENTS.md，一键安装。",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "agent"
+        ]
+      },
+      {
+        "repo": "azakhary/humanoit",
+        "owner": "azakhary",
+        "name": "humanoit",
+        "stars": 2245,
+        "velocity": 658,
+        "delta": 601,
+        "age_days": 3.4,
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "new": false,
+        "zh_description": "开源 3D 角色编辑器，支持身体与面部雕刻、基于发缕的毛发梳理、服装设计及动画制作。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "HKUDS/Game-Anything",
+        "owner": "HKUDS",
+        "name": "Game-Anything",
+        "stars": 8392,
+        "velocity": 652,
+        "delta": 164,
+        "age_days": 12.9,
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "new": false,
+        "zh_description": "Game-Anything：玩遍游戏，学尽万物。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "51bodila/quant-trading-math",
+        "owner": "51bodila",
+        "name": "quant-trading-math",
+        "stars": 4096,
+        "velocity": 447,
+        "delta": 26,
+        "age_days": 9.2,
+        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
+        "new": false,
+        "zh_description": "量化交易机器人背后的数学原理：10 个层级、50 个公式，以及 148 个经过测试、可用于任意交易系统的 Python 函数。面试",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "muse glimmer 1.5",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #23"
+        ],
+        "examples": [
+          "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text, ♥241)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text, ♥241)"
+        ]
+      },
+      {
+        "term": "relic y2k",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #41"
+        ],
+        "examples": [
+          "GeneralReasoning/Relic-Y2K-20B-Chat (text-generation, ♥173)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "GeneralReasoning/Relic-Y2K-20B-Chat (text-generation, ♥173)"
+        ]
+      },
+      {
+        "term": "mistral 5 nano basalt",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #45"
+        ],
+        "examples": [
+          "jesdga/Mistral-5-Nano-Basalt (?, ♥161)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "jesdga/Mistral-5-Nano-Basalt (?, ♥161)"
+        ]
+      },
+      {
+        "term": "nemochonk nano",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #48"
+        ],
+        "examples": [
+          "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF (?, ♥171)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF (?, ♥171)"
+        ]
+      },
+      {
+        "term": "uncensored ai photo video generator",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout stefaniaeth2/uncensored-ai-photo-video-generator ★958 (958/day)"
+        ],
+        "examples": [
+          "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it dai"
+        ],
+        "variants": [
+          "uncensored ai photo video generator",
+          "stefaniaeth2 uncensored ai photo video generator"
+        ],
+        "posts": [],
+        "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "stefaniaeth2/uncensored-ai-photo-video-generator: 免费生成图像和视频的最佳 AI 工具。效果逼真、生成速度快，已有数百万用户在使用。"
+        ]
+      },
+      {
+        "term": "rattle",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout anthropics/rattle ★9333 (6432/day)"
+        ],
+        "examples": [
+          "anthropics/rattle: "
+        ],
+        "variants": [
+          "rattle",
+          "anthropics rattle",
+          "anthropic rattle"
+        ],
+        "posts": [],
+        "repo": "anthropics/rattle",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "anthropics/rattle: "
+        ]
+      },
+      {
+        "term": "nomodem",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout jonathanmuller/NoModem ★2542 (1483/day)"
+        ],
+        "examples": [
+          "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r"
+        ],
+        "variants": [
+          "nomodem",
+          "jonathanmuller nomodem"
+        ],
+        "posts": [],
+        "repo": "jonathanmuller/NoModem",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "jonathanmuller/NoModem: 仅需 5 美元即可用 ESP32-S3 实现 LTE：无需调制解调器芯片，也无需 SIM 卡。通过 SoftSIM，Wi-Fi 无线电可变成一款软件定义 LTE 手机。"
+        ]
+      },
+      {
+        "term": "101 percent of astra 6 3",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout 51bodila/101-percent-of-astra-6.3 ★1017 (756/day)"
+        ],
+        "examples": [
+          "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
+        ],
+        "variants": [
+          "101 percent of astra 6 3",
+          "51bodila 101 percent of astra 6 3",
+          "bodila 101 percent of astra 6 3"
+        ],
+        "posts": [],
+        "repo": "51bodila/101-percent-of-astra-6.3",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "51bodila/101-percent-of-astra-6.3: 解锁 GPT-6.3 Astra 的全部能力，并按照 OpenAI 工程师推荐的方式完成配置。提供完整的 AGENTS.md，一键安装。"
+        ]
+      },
+      {
+        "term": "dev.pages.sourcelab apis",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 31 places (×31.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors dev.pages.sourcelab",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 31 places (×31.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.tollbooth",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 19 places (×18.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "com.tollbooth dpyc",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 19 places (×18.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.lorchlabs",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 18 places (×18.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "design117 contextapi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 15 places (×15.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.javier design117",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 15 places (×15.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.javier",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 15 places (×15.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.pennyrecords",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 13 places (×13.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "com.pennyrecords topic",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×12.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "inside zus",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×11.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "zus multiple",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×11.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.trycloudflare.cook",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×11.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "com.trycloudflare.cook inside",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×11.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.dealerstealer",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.dealerstealer",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "peacekeeper",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "peacekeepermcp",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "shipofficial",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "deals",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 9 places (×6.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "tollbooth",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "dpyc tollbooth",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.bgdnkor extra",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.bgdnkor",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "xray",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×4.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-18_evening",
     "date": "2026-12-18",
     "slot": "evening",
