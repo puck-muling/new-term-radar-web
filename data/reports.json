@@ -1,5 +1,838 @@
 [
   {
+    "id": "2026-12-20_evening",
+    "date": "2026-12-20",
+    "slot": "evening",
+    "label": "2026-12-20 晚场 (19:00)",
+    "breakouts": 15,
+    "new_breakouts": 3,
+    "leads": 29,
+    "max_velocity": 8161,
+    "max_velocity_repo": "anthropics/rattle",
+    "repos": [
+      {
+        "repo": "anthropics/rattle",
+        "owner": "anthropics",
+        "name": "rattle",
+        "stars": 23063,
+        "velocity": 8161,
+        "delta": 8093,
+        "age_days": 2.8,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "walidboulanouar/freefall",
+        "owner": "walidboulanouar",
+        "name": "freefall",
+        "stars": 34918,
+        "velocity": 6400,
+        "delta": 2811,
+        "age_days": 5.5,
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
+        "new": false,
+        "zh_description": "开源的 OpenAI Skydive 替代品，排名第一。只需开口，即可轻松操作。适用于 macOS 的语音与屏幕智能体，可搭配任何 mo",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "the-shop/mitnc",
+        "owner": "the-shop",
+        "name": "mitnc",
+        "stars": 6388,
+        "velocity": 6388,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "new": true,
+        "variants": [
+          "mitnc",
+          "the-shop mitnc",
+          "the mitnc"
+        ],
+        "zh_description": "MIT + NO CLAUDE 许可证（MITNC-1.0）：采用 MIT 风格的宽松许可条款，但 Anthropic, PBC 不适用",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "jonathanmuller/NoModem",
+        "owner": "jonathanmuller",
+        "name": "NoModem",
+        "stars": 6548,
+        "velocity": 2120,
+        "delta": 2989,
+        "age_days": 3.1,
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
+        "new": false,
+        "zh_description": "仅需 5 美元即可用 ESP32-S3 实现 LTE：无需调制解调器芯片，也无需 SIM 卡。通过 SoftSIM，Wi-Fi 无线电可变成一款软件定义 LTE 手机。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "azakhary/humanoit",
+        "owner": "azakhary",
+        "name": "humanoit",
+        "stars": 4786,
+        "velocity": 1000,
+        "delta": 1594,
+        "age_days": 4.8,
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "new": false,
+        "zh_description": "开源 3D 角色编辑器，支持身体与面部雕刻、基于发缕的毛发梳理、服装设计及动画制作。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "tiann/iDroid",
+        "owner": "tiann",
+        "name": "iDroid",
+        "stars": 17364,
+        "velocity": 1590,
+        "delta": 737,
+        "age_days": 10.9,
+        "description": "Open an app. You're in iOS.",
+        "new": false,
+        "zh_description": "打开一款应用，即刻进入 iOS。",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "Bndrwe/bob",
+        "owner": "Bndrwe",
+        "name": "bob",
+        "stars": 1879,
+        "velocity": 1185,
+        "delta": null,
+        "age_days": 1.6,
+        "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+        "new": true,
+        "variants": [
+          "bob",
+          "bndrwe bob",
+          "andrew bob"
+        ],
+        "zh_description": "面向 AI 智能体的 3D 建模、灯光与路径追踪。单个 1.08 MB 文件，无任何依赖。",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "saadkamal/opensky",
+        "owner": "saadkamal",
+        "name": "opensky",
+        "stars": 6373,
+        "velocity": 1153,
+        "delta": 445,
+        "age_days": 5.5,
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
+        "new": false,
+        "zh_description": "适用于 macOS、Windows 和 Linux 的最佳开源 OpenAI Skydive 替代方案。通过语音或文本控制你的电脑，w",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "skuza-oss/vodka",
+        "owner": "skuza-oss",
+        "name": "vodka",
+        "stars": 15348,
+        "velocity": 1131,
+        "delta": 965,
+        "age_days": 13.6,
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
+        "new": false,
+        "zh_description": "VODKA——由 skuza 打造的高性能 Windows D3D12 Xbox Series 兼容层及桌面启动器。社区：https:/",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "khanhduytran0/3uFPSync",
+        "owner": "khanhduytran0",
+        "name": "3uFPSync",
+        "stars": 947,
+        "velocity": 913,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+        "new": true,
+        "variants": [
+          "3ufpsync",
+          "khanhduytran0 3ufpsync",
+          "duy 3ufpsync"
+        ],
+        "zh_description": "独立脚本，用于将 3uTools 的 FairPlay 凭据安装到设备，从而支持对已下架应用进行永久签名",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "51bodila/all-uncensored-ai",
+        "owner": "51bodila",
+        "name": "all-uncensored-ai",
+        "stars": 8204,
+        "velocity": 839,
+        "delta": 162,
+        "age_days": 9.8,
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
+        "new": false,
+        "zh_description": "在电脑或手机上运行你自己的无审查 AI。只需一条命令即可检查设备、选出排名最高的模型并完成安装",
+        "tags": [
+          "全部",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "lymvista/DeskDive",
+        "owner": "lymvista",
+        "name": "DeskDive",
+        "stars": 4227,
+        "velocity": 837,
+        "delta": 521,
+        "age_days": 5.1,
+        "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Li",
+        "new": false,
+        "zh_description": "开源的 OpenAI Skydive 替代方案，使用 Rust 编写，大小约 10–14 MB，支持 Linux、Windows 和 macOS。采集耗时低于 6 ms，采用 DeepSeek / Gemini Li",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "ACE-Music/ACE-Music-V1-Flash",
+        "owner": "ACE-Music",
+        "name": "ACE-Music-V1-Flash",
+        "stars": 6121,
+        "velocity": 660,
+        "delta": 834,
+        "age_days": 9.3,
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
+        "new": false,
+        "zh_description": "ACE Music V1 Flash：在自己的计算机上将文本生成完整歌曲，流式播放速度比实际播放更快。循环运行的 20 亿参数语言模型",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
+        "owner": "stefaniaeth2",
+        "name": "uncensored-ai-photo-video-generator",
+        "stars": 1444,
+        "velocity": 810,
+        "delta": 267,
+        "age_days": 1.8,
+        "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it dai",
+        "new": false,
+        "zh_description": "免费生成图像和视频的最佳 AI 工具。效果逼真、生成速度快，已有数百万用户在使用。",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      },
+      {
+        "repo": "sai2fast/zword",
+        "owner": "sai2fast",
+        "name": "zword",
+        "stars": 3949,
+        "velocity": 300,
+        "delta": 648,
+        "age_days": 13.2,
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o",
+        "new": false,
+        "zh_description": "专为 AI 智能体打造的逆向工程引擎。几秒内即可反编译整个二进制文件；每个答案均有 o 作为依据",
+        "tags": [
+          "全部",
+          "智能体/Agent",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "agent",
+          "ui"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "krea2t revamped unrestricted",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #39"
+        ],
+        "examples": [
+          "unisper/Krea2T-Revamped-unrestricted (gradio, ♥34)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "unisper/Krea2T-Revamped-unrestricted (gradio, ♥34)"
+        ]
+      },
+      {
+        "term": "mitnc",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout the-shop/mitnc ★6388 (6388/day)"
+        ],
+        "examples": [
+          "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+        ],
+        "variants": [
+          "mitnc",
+          "the-shop mitnc",
+          "the mitnc"
+        ],
+        "posts": [],
+        "repo": "the-shop/mitnc",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "the-shop/mitnc: MIT + NO CLAUDE 许可证（MITNC-1.0）：采用 MIT 风格的宽松许可条款，但 Anthropic, PBC 不适用"
+        ]
+      },
+      {
+        "term": "bob",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout Bndrwe/bob ★1879 (1185/day)"
+        ],
+        "examples": [
+          "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies."
+        ],
+        "variants": [
+          "bob",
+          "bndrwe bob",
+          "andrew bob"
+        ],
+        "posts": [],
+        "repo": "Bndrwe/bob",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "Bndrwe/bob: 面向 AI 智能体的 3D 建模、灯光与路径追踪。单个 1.08 MB 文件，无任何依赖。"
+        ]
+      },
+      {
+        "term": "3ufpsync",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout khanhduytran0/3uFPSync ★947 (913/day)"
+        ],
+        "examples": [
+          "khanhduytran0/3uFPSync: Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"
+        ],
+        "variants": [
+          "3ufpsync",
+          "khanhduytran0 3ufpsync",
+          "duy 3ufpsync"
+        ],
+        "posts": [],
+        "repo": "khanhduytran0/3uFPSync",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "khanhduytran0/3uFPSync: 独立脚本，用于将 3uTools 的 FairPlay 凭据安装到设备，从而支持对已下架应用进行永久签名"
+        ]
+      },
+      {
+        "term": "au.com.policyworks",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 59 places (×59.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors au.com.policyworks",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 59 places (×59.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "com.unitcostlab.api",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 44 places (×44.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.unitcostlab.api",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 44 places (×44.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "spas",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 32 places (×32.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.bahatechsoftware.omni",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 13 places (×13.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.socialrows",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×10.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "tonydzi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×9.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors org.tialla",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 9 places (×9.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.benthepythondev00",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×7.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.benthepythondev00",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×7.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "bahadirtash",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "com.himilcapital",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.himilcapital",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.zakriaz",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.zakriaz",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "musestudio ops",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "tonydzi obsidian",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "games",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×5.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "reddy",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "peikoff",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.cheapaiapi.mcp",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.chiaballs",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.chiaballs dockyard",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.ivmalinov",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-19_evening",
     "date": "2026-12-19",
     "slot": "evening",
