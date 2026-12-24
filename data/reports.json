@@ -1,5 +1,828 @@
 [
   {
+    "id": "2026-12-24_evening",
+    "date": "2026-12-24",
+    "slot": "evening",
+    "label": "2026-12-24 晚场 (19:00)",
+    "breakouts": 15,
+    "new_breakouts": 3,
+    "leads": 29,
+    "max_velocity": 4862,
+    "max_velocity_repo": "the-shop/mitnc",
+    "repos": [
+      {
+        "repo": "the-shop/mitnc",
+        "owner": "the-shop",
+        "name": "mitnc",
+        "stars": 23820,
+        "velocity": 4862,
+        "delta": 310,
+        "age_days": 4.9,
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "new": false,
+        "zh_description": "MIT + NO CLAUDE 许可证（MITNC-1.0）：采用 MIT 风格的宽松许可条款，但 Anthropic, PBC 不适用",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "anthropics/rattle",
+        "owner": "anthropics",
+        "name": "rattle",
+        "stars": 32690,
+        "velocity": 4789,
+        "delta": 242,
+        "age_days": 6.8,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "walidboulanouar/freefall",
+        "owner": "walidboulanouar",
+        "name": "freefall",
+        "stars": 42191,
+        "velocity": 4462,
+        "delta": 503,
+        "age_days": 9.5,
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
+        "new": false,
+        "zh_description": "开源的 OpenAI Skydive 替代品，排名第一。只需开口，即可轻松操作。适用于 macOS 的语音与屏幕智能体，可搭配任何 mo",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "Taichu-AI/ZDTaichu5.1-4B",
+        "owner": "Taichu-AI",
+        "name": "ZDTaichu5.1-4B",
+        "stars": 2503,
+        "velocity": 430,
+        "delta": 1776,
+        "age_days": 5.8,
+        "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+        "new": true,
+        "variants": [
+          "zdtaichu5 1 4b",
+          "taichu-ai zdtaichu5 1 4b"
+        ],
+        "zh_description": "ZDTaichu5.1-4B：面向物理世界理解与长时程具身行动的多模态基础模型",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "jonathanmuller/NoModem",
+        "owner": "jonathanmuller",
+        "name": "NoModem",
+        "stars": 11139,
+        "velocity": 1571,
+        "delta": 94,
+        "age_days": 7.1,
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
+        "new": false,
+        "zh_description": "仅需 5 美元即可用 ESP32-S3 实现 LTE：无需调制解调器芯片，也无需 SIM 卡。通过 SoftSIM，Wi-Fi 无线电可变成一款软件定义 LTE 手机。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "ACE-Music/ACE-Music-V1-Flash",
+        "owner": "ACE-Music",
+        "name": "ACE-Music-V1-Flash",
+        "stars": 7979,
+        "velocity": 601,
+        "delta": 1246,
+        "age_days": 13.3,
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
+        "new": false,
+        "zh_description": "ACE Music V1 Flash：在自己的计算机上将文本生成完整歌曲，流式播放速度比实际播放更快。循环运行的 20 亿参数语言模型",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "21ar/open-ui",
+        "owner": "21ar",
+        "name": "open-ui",
+        "stars": 3947,
+        "velocity": 1234,
+        "delta": 295,
+        "age_days": 3.2,
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "new": false,
+        "zh_description": "精心整理的真实世界 UI 交互、动效模式与设计指南，面向设计师和开发者。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "cvhris144/uncensored-ai-photo-video-generators",
+        "owner": "cvhris144",
+        "name": "uncensored-ai-photo-video-generators",
+        "stars": 1057,
+        "velocity": 1057,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator",
+        "new": true,
+        "variants": [
+          "uncensored ai photo video generators",
+          "cvhris144 uncensored ai photo video generators"
+        ],
+        "zh_description": "面向成年人（18+）的完全无审查 AI 图像与视频生成器，支持自然语音和文本生成，可自由选择最佳生成器",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "azakhary/humanoit",
+        "owner": "azakhary",
+        "name": "humanoit",
+        "stars": 7394,
+        "velocity": 842,
+        "delta": 147,
+        "age_days": 8.8,
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "new": false,
+        "zh_description": "开源 3D 角色编辑器，支持身体与面部雕刻、基于发缕的毛发梳理、服装设计及动画制作。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "saadkamal/opensky",
+        "owner": "saadkamal",
+        "name": "opensky",
+        "stars": 7988,
+        "velocity": 839,
+        "delta": 120,
+        "age_days": 9.5,
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
+        "new": false,
+        "zh_description": "适用于 macOS、Windows 和 Linux 的最佳开源 OpenAI Skydive 替代方案。通过语音或文本控制你的电脑，w",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "anomalyco/blood",
+        "owner": "anomalyco",
+        "name": "blood",
+        "stars": 8328,
+        "velocity": 672,
+        "delta": 809,
+        "age_days": 12.4,
+        "description": "A stupidly fast language for building anything.",
+        "new": false,
+        "zh_description": "一门快得惊人的语言，适合构建任何东西。",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      },
+      {
+        "repo": "lymvista/DeskDive",
+        "owner": "lymvista",
+        "name": "DeskDive",
+        "stars": 6003,
+        "velocity": 663,
+        "delta": 130,
+        "age_days": 9.1,
+        "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero ",
+        "new": false,
+        "zh_description": "一款使用 Rust 编写的原生替代方案，可替代 OpenAI Skydive，支持 Linux、macOS 和 Windows。占用空间小于 6 MB，捕获耗时低于 6 毫秒，可即时接管，零配置。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "Bndrwe/bob",
+        "owner": "Bndrwe",
+        "name": "bob",
+        "stars": 3656,
+        "velocity": 655,
+        "delta": 137,
+        "age_days": 5.6,
+        "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+        "new": false,
+        "zh_description": "专为智能体打造的 3D 建模、光照与渲染引擎。单个文件仅 1.16 MB，零依赖。",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "51bodila/all-uncensored-ai",
+        "owner": "51bodila",
+        "name": "all-uncensored-ai",
+        "stars": 8569,
+        "velocity": 622,
+        "delta": 37,
+        "age_days": 13.8,
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
+        "new": false,
+        "zh_description": "在电脑或手机上运行你自己的无审查 AI。只需一条命令即可检查设备、选出排名最高的模型并完成安装",
+        "tags": [
+          "全部",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "RealCodeGutter/Lossless-Scaling-Desktop",
+        "owner": "RealCodeGutter",
+        "name": "Lossless-Scaling-Desktop",
+        "stars": 601,
+        "velocity": 601,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
+        "new": true,
+        "variants": [
+          "lossless scaling desktop",
+          "realcodegutter lossless scaling desktop"
+        ],
+        "zh_description": "Lossless Scaling 是一款功能全面的图像与视频无损缩放应用，支持多种格式。",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "ui"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "hy4.1 flash",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #27"
+        ],
+        "examples": [
+          "tencent/Hy4.1-flash (image-text-to-text, ♥184)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "tencent/Hy4.1-flash (image-text-to-text, ♥184)"
+        ]
+      },
+      {
+        "term": "uncensored ai photo video generators",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout cvhris144/uncensored-ai-photo-video-generators ★1057 (1057/day)"
+        ],
+        "examples": [
+          "cvhris144/uncensored-ai-photo-video-generators: Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator"
+        ],
+        "variants": [
+          "uncensored ai photo video generators",
+          "cvhris144 uncensored ai photo video generators"
+        ],
+        "posts": [],
+        "repo": "cvhris144/uncensored-ai-photo-video-generators",
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "cvhris144/uncensored-ai-photo-video-generators: 面向成年人（18+）的完全无审查 AI 图像与视频生成器，支持自然语音和文本生成，可自由选择最佳生成器"
+        ]
+      },
+      {
+        "term": "lossless scaling desktop",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout RealCodeGutter/Lossless-Scaling-Desktop ★601 (601/day)"
+        ],
+        "examples": [
+          "RealCodeGutter/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
+        ],
+        "variants": [
+          "lossless scaling desktop",
+          "realcodegutter lossless scaling desktop"
+        ],
+        "posts": [],
+        "repo": "RealCodeGutter/Lossless-Scaling-Desktop",
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "RealCodeGutter/Lossless-Scaling-Desktop: Lossless Scaling 是一款功能全面的图像与视频无损缩放应用，支持多种格式。"
+        ]
+      },
+      {
+        "term": "zdtaichu5 1 4b",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout Taichu-AI/ZDTaichu5.1-4B ★2503 (430/day, +1776 in a day)"
+        ],
+        "examples": [
+          "Taichu-AI/ZDTaichu5.1-4B: ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action"
+        ],
+        "variants": [
+          "zdtaichu5 1 4b",
+          "taichu-ai zdtaichu5 1 4b"
+        ],
+        "posts": [],
+        "repo": "Taichu-AI/ZDTaichu5.1-4B",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "Taichu-AI/ZDTaichu5.1-4B: ZDTaichu5.1-4B：面向物理世界理解与长时程具身行动的多模态基础模型"
+        ]
+      },
+      {
+        "term": "sites",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 718 places (×605.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.epistemedeus",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 26 places (×25.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.epistemedeus",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 26 places (×25.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.epistemedeus x402",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×11.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.datadmon",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 9 places (×7.4)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "simoes",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "simoesctt",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "ctt",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "spacexoxo",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "lostinspacexoxo",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "lost",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "riaevangelist",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "riaevangelist roshi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "mai",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.thienphucnt",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors xyz.fireflyai",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.b2bcosthub",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "achultman",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "charlielz",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "shermanxwz",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "techprofusesg",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.cubelv",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "com.cubelv taiwan",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "taiwan",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×3.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "like",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-24_morning",
     "date": "2026-12-24",
     "slot": "morning",
