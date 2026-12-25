@@ -1,5 +1,840 @@
 [
   {
+    "id": "2026-12-25_morning",
+    "date": "2026-12-25",
+    "slot": "morning",
+    "label": "2026-12-25 早场 (10:00)",
+    "breakouts": 15,
+    "new_breakouts": 3,
+    "leads": 29,
+    "max_velocity": 4426,
+    "max_velocity_repo": "anthropics/rattle",
+    "repos": [
+      {
+        "repo": "anthropics/rattle",
+        "owner": "anthropics",
+        "name": "rattle",
+        "stars": 32975,
+        "velocity": 4426,
+        "delta": 285,
+        "age_days": 7.5,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "the-shop/mitnc",
+        "owner": "the-shop",
+        "name": "mitnc",
+        "stars": 24147,
+        "velocity": 4371,
+        "delta": 327,
+        "age_days": 5.5,
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "new": false,
+        "zh_description": "MIT + NO CLAUDE 许可证（MITNC-1.0）：采用 MIT 风格的宽松许可条款，但 Anthropic, PBC 不适用",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "walidboulanouar/freefall",
+        "owner": "walidboulanouar",
+        "name": "freefall",
+        "stars": 42768,
+        "velocity": 4242,
+        "delta": 577,
+        "age_days": 10.1,
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
+        "new": false,
+        "zh_description": "开源的 OpenAI Skydive 替代品，排名第一。只需开口，即可轻松操作。适用于 macOS 的语音与屏幕智能体，可搭配任何 mo",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "cvhris144/uncensored-ai-photo-video-generators",
+        "owner": "cvhris144",
+        "name": "uncensored-ai-photo-video-generators",
+        "stars": 2069,
+        "velocity": 2069,
+        "delta": 1012,
+        "age_days": 1.0,
+        "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator",
+        "new": false,
+        "zh_description": "面向成年人（18+）的完全无审查 AI 图像与视频生成器，支持自然语音和文本生成，可自由选择最佳生成器",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "yetone/alma",
+        "owner": "yetone",
+        "name": "alma",
+        "stars": 1504,
+        "velocity": 1504,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "new": true,
+        "variants": [
+          "alma",
+          "yetone alma"
+        ],
+        "zh_description": "herdr 的 AI 智能体运行框架及 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发",
+          "智能体/Agent",
+          "视觉/UI",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity",
+          "agent",
+          "ui",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "jonathanmuller/NoModem",
+        "owner": "jonathanmuller",
+        "name": "NoModem",
+        "stars": 11345,
+        "velocity": 1471,
+        "delta": 206,
+        "age_days": 7.7,
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
+        "new": false,
+        "zh_description": "仅需 5 美元即可用 ESP32-S3 实现 LTE：无需调制解调器芯片，也无需 SIM 卡。通过 SoftSIM，Wi-Fi 无线电可变成一款软件定义 LTE 手机。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "anomalyco/blood",
+        "owner": "anomalyco",
+        "name": "blood",
+        "stars": 9785,
+        "velocity": 751,
+        "delta": 1457,
+        "age_days": 13.0,
+        "description": "A stupidly fast language for building anything.",
+        "new": false,
+        "zh_description": "一门快得惊人的语言，适合构建任何东西。",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      },
+      {
+        "repo": "21ar/open-ui",
+        "owner": "21ar",
+        "name": "open-ui",
+        "stars": 4259,
+        "velocity": 1114,
+        "delta": 312,
+        "age_days": 3.8,
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "new": false,
+        "zh_description": "精心整理的真实世界 UI 交互、动效模式与设计指南，面向设计师和开发者。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "adaptyteam/paywall-expert",
+        "owner": "adaptyteam",
+        "name": "paywall-expert",
+        "stars": 1094,
+        "velocity": 1062,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "new": true,
+        "variants": [
+          "paywall expert",
+          "adaptyteam paywall expert",
+          "adapty paywall expert"
+        ],
+        "zh_description": "用于付费墙与定价决策的 Claude Code 技能：结合财务依据决定发布、暂缓或回滚。",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "azakhary/humanoit",
+        "owner": "azakhary",
+        "name": "humanoit",
+        "stars": 7595,
+        "velocity": 807,
+        "delta": 201,
+        "age_days": 9.4,
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "new": false,
+        "zh_description": "开源 3D 角色编辑器，支持身体与面部雕刻、基于发缕的毛发梳理、服装设计及动画制作。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "saadkamal/opensky",
+        "owner": "saadkamal",
+        "name": "opensky",
+        "stars": 8173,
+        "velocity": 805,
+        "delta": 185,
+        "age_days": 10.2,
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
+        "new": false,
+        "zh_description": "适用于 macOS、Windows 和 Linux 的最佳开源 OpenAI Skydive 替代方案。通过语音或文本控制你的电脑，w",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "Cosmo/pectin",
+        "owner": "Cosmo",
+        "name": "pectin",
+        "stars": 1699,
+        "velocity": 190,
+        "delta": 693,
+        "age_days": 8.9,
+        "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics an",
+        "new": true,
+        "variants": [
+          "pectin",
+          "cosmo pectin",
+          "devran pectin"
+        ],
+        "zh_description": "在 Raspberry Pi 5、Compute Module 5 和 Raspberry Pi 500+ 上直接运行 macOS，并通过硬件加速的 Metal 图形提供支持",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+        "owner": "jasersandi",
+        "name": "AI-Girlfriend-Photo-Video-Generator",
+        "stars": 2362,
+        "velocity": 251,
+        "delta": 646,
+        "age_days": 9.4,
+        "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and s",
+        "new": false,
+        "zh_description": "AI 女友照片与视频生成器：创建专属 AI 女友或男友，进行聊天，并定制照片和视频",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+        "owner": "kesnsandi",
+        "name": "Uncensored-AI-Image-Video-Generator",
+        "stars": 2373,
+        "velocity": 253,
+        "delta": 640,
+        "age_days": 9.4,
+        "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short",
+        "new": false,
+        "zh_description": "面向成年人（18+）的无审查 AI 图片与视频生成器：设计逼真或动漫风格角色，随后生成照片和短视频",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      },
+      {
+        "repo": "lymvista/DeskDive",
+        "owner": "lymvista",
+        "name": "DeskDive",
+        "stars": 6149,
+        "velocity": 635,
+        "delta": 146,
+        "age_days": 9.7,
+        "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero ",
+        "new": false,
+        "zh_description": "一款使用 Rust 编写的原生替代方案，可替代 OpenAI Skydive，支持 Linux、macOS 和 Windows。占用空间小于 6 MB，捕获耗时低于 6 毫秒，可即时接管，零配置。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "capabilities index",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #30"
+        ],
+        "examples": [
+          "TelperionAI/capabilities-index (static, ♥21)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "TelperionAI/capabilities-index (static, ♥21)"
+        ]
+      },
+      {
+        "term": "alma",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout yetone/alma ★1504 (1504/day)"
+        ],
+        "examples": [
+          "yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+        ],
+        "variants": [
+          "alma",
+          "yetone alma"
+        ],
+        "posts": [],
+        "repo": "yetone/alma",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "yetone/alma: herdr 的 AI 智能体运行框架及 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android"
+        ]
+      },
+      {
+        "term": "paywall expert",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout adaptyteam/paywall-expert ★1094 (1062/day)"
+        ],
+        "examples": [
+          "adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+        ],
+        "variants": [
+          "paywall expert",
+          "adaptyteam paywall expert",
+          "adapty paywall expert"
+        ],
+        "posts": [],
+        "repo": "adaptyteam/paywall-expert",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "adaptyteam/paywall-expert: 用于付费墙与定价决策的 Claude Code 技能：结合财务依据决定发布、暂缓或回滚。"
+        ]
+      },
+      {
+        "term": "pectin",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout Cosmo/pectin ★1699 (190/day, +693 in a day)"
+        ],
+        "examples": [
+          "Cosmo/pectin: Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics an"
+        ],
+        "variants": [
+          "pectin",
+          "cosmo pectin",
+          "devran pectin"
+        ],
+        "posts": [],
+        "repo": "Cosmo/pectin",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "Cosmo/pectin: 在 Raspberry Pi 5、Compute Module 5 和 Raspberry Pi 500+ 上直接运行 macOS，并通过硬件加速的 Metal 图形提供支持"
+        ]
+      },
+      {
+        "term": "jeremylongshore",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 1788 places (×1460.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "davila7",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 581 places (×581.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "sickn33 antigravity",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 398 places (×398.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "gptomics",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 265 places (×265.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "gptomics bioskills",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 265 places (×265.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "yourusername",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 289 places (×199.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "parcadei continuous",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 155 places (×155.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "charleswiltgen",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 123 places (×123.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "charleswiltgen axiom",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 123 places (×123.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "madappgang",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 120 places (×120.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "skillsbench",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 118 places (×118.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "benchflow",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 118 places (×118.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "benchflow skillsbench",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 118 places (×118.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "continuous",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 157 places (×114.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "plus",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 1808 places (×101.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "dense",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 143 places (×98.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "openclaw",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 1398 places (×89.4)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "hoangnguyen0403",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 82 places (×82.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "wshobson",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 133 places (×76.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "dadbodgeoff drift",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 72 places (×72.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "username",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 118 places (×70.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "tuning",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 91 places (×59.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "patterns",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 218 places (×59.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "handling",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 59 places (×54.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "dotfiles",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 67 places (×54.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-24_evening",
     "date": "2026-12-24",
     "slot": "evening",
