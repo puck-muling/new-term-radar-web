@@ -1,5 +1,832 @@
 [
   {
+    "id": "2026-12-26_morning",
+    "date": "2026-12-26",
+    "slot": "morning",
+    "label": "2026-12-26 早场 (10:00)",
+    "breakouts": 15,
+    "new_breakouts": 2,
+    "leads": 29,
+    "max_velocity": 3942,
+    "max_velocity_repo": "walidboulanouar/freefall",
+    "repos": [
+      {
+        "repo": "walidboulanouar/freefall",
+        "owner": "walidboulanouar",
+        "name": "freefall",
+        "stars": 43685,
+        "velocity": 3942,
+        "delta": 482,
+        "age_days": 11.1,
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
+        "new": false,
+        "zh_description": "开源的 OpenAI Skydive 替代品，排名第一。只需开口，即可轻松操作。适用于 macOS 的语音与屏幕智能体，可搭配任何 mo",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "anthropics/rattle",
+        "owner": "anthropics",
+        "name": "rattle",
+        "stars": 33273,
+        "velocity": 3937,
+        "delta": 156,
+        "age_days": 8.5,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "the-shop/mitnc",
+        "owner": "the-shop",
+        "name": "mitnc",
+        "stars": 24723,
+        "velocity": 3789,
+        "delta": 240,
+        "age_days": 6.5,
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "new": false,
+        "zh_description": "MIT + NO CLAUDE 许可证（MITNC-1.0）：采用 MIT 风格的宽松许可条款，但 Anthropic, PBC 不适用",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "yetone/alma",
+        "owner": "yetone",
+        "name": "alma",
+        "stars": 4976,
+        "velocity": 3155,
+        "delta": 1608,
+        "age_days": 1.6,
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "new": false,
+        "zh_description": "herdr 的 AI 智能体运行框架及 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent",
+          "视觉/UI",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent",
+          "ui",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "fursonek/smooth",
+        "owner": "fursonek",
+        "name": "smooth",
+        "stars": 2943,
+        "velocity": 2567,
+        "delta": 2512,
+        "age_days": 1.1,
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "new": true,
+        "variants": [
+          "smooth",
+          "fursonek smooth",
+          "szymon smooth"
+        ],
+        "zh_description": "一款使用 Rust 编写、面向 Windows 11 的任务栏、主页面板、开始菜单和窗口切换器",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发",
+          "视觉/UI",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity",
+          "ui",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "cvhris144/uncensored-ai-photo-video-generators",
+        "owner": "cvhris144",
+        "name": "uncensored-ai-photo-video-generators",
+        "stars": 2584,
+        "velocity": 1492,
+        "delta": 274,
+        "age_days": 1.7,
+        "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator",
+        "new": false,
+        "zh_description": "面向成年人（18+）的完全无审查 AI 图像与视频生成器，支持自然语音和文本生成，可自由选择最佳生成器",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "anomalyco/blood",
+        "owner": "anomalyco",
+        "name": "blood",
+        "stars": 11763,
+        "velocity": 839,
+        "delta": 1363,
+        "age_days": 14.0,
+        "description": "A stupidly fast language for building anything.",
+        "new": false,
+        "zh_description": "一门快得惊人的语言，适合构建任何东西。",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      },
+      {
+        "repo": "jonathanmuller/NoModem",
+        "owner": "jonathanmuller",
+        "name": "NoModem",
+        "stars": 11690,
+        "velocity": 1341,
+        "delta": 217,
+        "age_days": 8.7,
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
+        "new": false,
+        "zh_description": "仅需 5 美元即可用 ESP32-S3 实现 LTE：无需调制解调器芯片，也无需 SIM 卡。通过 SoftSIM，Wi-Fi 无线电可变成一款软件定义 LTE 手机。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "21ar/open-ui",
+        "owner": "21ar",
+        "name": "open-ui",
+        "stars": 4666,
+        "velocity": 967,
+        "delta": 246,
+        "age_days": 4.8,
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "new": false,
+        "zh_description": "精心整理的真实世界 UI 交互、动效模式与设计指南，面向设计师和开发者。",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      },
+      {
+        "repo": "Symbolia-Assurance/hybrid-cls-v2",
+        "owner": "Symbolia-Assurance",
+        "name": "hybrid-cls-v2",
+        "stars": 924,
+        "velocity": 920,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+        "new": true,
+        "variants": [
+          "hybrid cls v2",
+          "symbolia-assurance hybrid cls v2",
+          "symbolia hybrid cls v2"
+        ],
+        "zh_description": "为编程与语言任务打造的高效 KV Cache 和快速权重预填充方案",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "saadkamal/opensky",
+        "owner": "saadkamal",
+        "name": "opensky",
+        "stars": 8528,
+        "velocity": 765,
+        "delta": 225,
+        "age_days": 11.2,
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
+        "new": false,
+        "zh_description": "适用于 macOS、Windows 和 Linux 的最佳开源 OpenAI Skydive 替代方案。通过语音或文本控制你的电脑，w",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "azakhary/humanoit",
+        "owner": "azakhary",
+        "name": "humanoit",
+        "stars": 7836,
+        "velocity": 753,
+        "delta": 140,
+        "age_days": 10.4,
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "new": false,
+        "zh_description": "开源 3D 角色编辑器，支持身体与面部雕刻、基于发缕的毛发梳理、服装设计及动画制作。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "lymvista/DeskDive",
+        "owner": "lymvista",
+        "name": "DeskDive",
+        "stars": 6365,
+        "velocity": 596,
+        "delta": 121,
+        "age_days": 10.7,
+        "description": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero ",
+        "new": false,
+        "zh_description": "OpenAI Skydrive 的原生 Rust 替代方案（不超过 21 MiB），支持 Linux、macOS 和 Windows。采集耗时低于 6 毫秒，可即时接管，零依赖",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "adaptyteam/paywall-expert",
+        "owner": "adaptyteam",
+        "name": "paywall-expert",
+        "stars": 1203,
+        "velocity": 593,
+        "delta": 41,
+        "age_days": 2.0,
+        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "new": false,
+        "zh_description": "用于付费墙与定价决策的 Claude Code 技能：结合财务依据决定发布、暂缓或回滚。",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "Bndrwe/bob",
+        "owner": "Bndrwe",
+        "name": "bob",
+        "stars": 4095,
+        "velocity": 568,
+        "delta": 116,
+        "age_days": 7.2,
+        "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+        "new": false,
+        "zh_description": "一款面向 AI 智能体的 3D 建模、光照与渲染引擎。体积小、仅需单个文件，且无任何依赖。",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "ling 3.3 flash",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #20"
+        ],
+        "examples": [
+          "inclusionAI/Ling-3.3-flash (image-text-to-text, ♥214)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "inclusionAI/Ling-3.3-flash (image-text-to-text, ♥214)"
+        ]
+      },
+      {
+        "term": "portrait acting",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #48"
+        ],
+        "examples": [
+          "rafaelcaricio/portrait-acting-studio (static, ♥13)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "rafaelcaricio/portrait-acting-studio (static, ♥13)"
+        ]
+      },
+      {
+        "term": "smooth",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout fursonek/smooth ★2943 (2567/day, +2512 in a day)"
+        ],
+        "examples": [
+          "fursonek/smooth: A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+        ],
+        "variants": [
+          "smooth",
+          "fursonek smooth",
+          "szymon smooth"
+        ],
+        "posts": [],
+        "repo": "fursonek/smooth",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "fursonek/smooth: 一款使用 Rust 编写、面向 Windows 11 的任务栏、主页面板、开始菜单和窗口切换器"
+        ]
+      },
+      {
+        "term": "hybrid cls v2",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout Symbolia-Assurance/hybrid-cls-v2 ★924 (920/day)"
+        ],
+        "examples": [
+          "Symbolia-Assurance/hybrid-cls-v2: Efficient KV-Cache & Fast-Weight Prefill for coding and language"
+        ],
+        "variants": [
+          "hybrid cls v2",
+          "symbolia-assurance hybrid cls v2",
+          "symbolia hybrid cls v2"
+        ],
+        "posts": [],
+        "repo": "Symbolia-Assurance/hybrid-cls-v2",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "Symbolia-Assurance/hybrid-cls-v2: 为编程与语言任务打造的高效 KV Cache 和快速权重预填充方案"
+        ]
+      },
+      {
+        "term": "sites",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 722 places (×585.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "sober",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 13 places (×12.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors dev.workers.minjae",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×11.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "turnazeynep081",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×11.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "ledger",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 18 places (×8.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.signedtools",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "matkang",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.r7lab",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×7.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.benthepythondev00",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 13 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.benthepythondev00",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 13 places (×7.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "proof",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×6.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "benthepythondev00 apify",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 7 places (×6.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "apify",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 13 places (×5.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "r7lab",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "radar",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 21 places (×5.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "benthepythondev00",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×5.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "lighting",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "spacexoxo",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "lostinspacexoxo",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors xyz.apexfaucet",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.4)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "lost",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "dev.pages.emavema",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors dev.pages.emavema",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "dev.workers.angu duel.meridian",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors dev.workers.angu",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-25_evening",
     "date": "2026-12-25",
     "slot": "evening",
