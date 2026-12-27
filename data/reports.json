@@ -1,5 +1,912 @@
 [
   {
+    "id": "2026-12-27_morning",
+    "date": "2026-12-27",
+    "slot": "morning",
+    "label": "2026-12-27 早场 (10:00)",
+    "breakouts": 15,
+    "new_breakouts": 4,
+    "leads": 32,
+    "max_velocity": 3692,
+    "max_velocity_repo": "walidboulanouar/freefall",
+    "repos": [
+      {
+        "repo": "walidboulanouar/freefall",
+        "owner": "walidboulanouar",
+        "name": "freefall",
+        "stars": 44604,
+        "velocity": 3692,
+        "delta": 601,
+        "age_days": 12.1,
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
+        "new": false,
+        "zh_description": "开源的 OpenAI Skydive 替代品，排名第一。只需开口，即可轻松操作。适用于 macOS 的语音与屏幕智能体，可搭配任何 mo",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "anthropics/rattle",
+        "owner": "anthropics",
+        "name": "rattle",
+        "stars": 33560,
+        "velocity": 3551,
+        "delta": 184,
+        "age_days": 9.5,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "the-shop/mitnc",
+        "owner": "the-shop",
+        "name": "mitnc",
+        "stars": 25199,
+        "velocity": 3349,
+        "delta": 282,
+        "age_days": 7.5,
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "new": false,
+        "zh_description": "MIT + NO CLAUDE 许可证（MITNC-1.0）：采用 MIT 风格的宽松许可条款，但 Anthropic, PBC 不适用",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "fursonek/smooth",
+        "owner": "fursonek",
+        "name": "smooth",
+        "stars": 6367,
+        "velocity": 2966,
+        "delta": 1957,
+        "age_days": 2.1,
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "new": false,
+        "zh_description": "一款使用 Rust 编写、面向 Windows 11 的任务栏、主页面板、开始菜单和窗口切换器",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "anomalyco/bloodshot",
+        "owner": "anomalyco",
+        "name": "bloodshot",
+        "stars": 3028,
+        "velocity": 2616,
+        "delta": 1702,
+        "age_days": 1.2,
+        "description": "A code-first film studio written in Blood",
+        "new": false,
+        "zh_description": "一个用 Blood 编写的代码优先型电影工作室",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "yetone/alma",
+        "owner": "yetone",
+        "name": "alma",
+        "stars": 6171,
+        "velocity": 2395,
+        "delta": 463,
+        "age_days": 2.6,
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "new": false,
+        "zh_description": "herdr 的 AI 智能体运行框架及 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent",
+          "视觉/UI",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent",
+          "ui",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "context-dot-dev/blood-browser",
+        "owner": "context-dot-dev",
+        "name": "blood-browser",
+        "stars": 2142,
+        "velocity": 1877,
+        "delta": 1109,
+        "age_days": 1.1,
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
+        "new": false,
+        "zh_description": "一个用 Blood 从零编写的无头浏览器，支持 HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+        "owner": "arezoumarita2-spec",
+        "name": "ai-image-video-generators-no-filter",
+        "stars": 2127,
+        "velocity": 784,
+        "delta": 1298,
+        "age_days": 2.7,
+        "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full revie",
+        "new": true,
+        "variants": [
+          "ai image video generators no filter",
+          "arezoumarita2-spec ai image video generators no filter"
+        ],
+        "zh_description": "对比 AI 图像和视频生成器的质量、一致性及单次生成成本。探索各类工具并阅读完整评测。",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "ui"
+        ]
+      },
+      {
+        "repo": "jonathanmuller/NoModem",
+        "owner": "jonathanmuller",
+        "name": "NoModem",
+        "stars": 11922,
+        "velocity": 1227,
+        "delta": 155,
+        "age_days": 9.7,
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
+        "new": false,
+        "zh_description": "仅需 5 美元即可用 ESP32-S3 实现 LTE：无需调制解调器芯片，也无需 SIM 卡。通过 SoftSIM，Wi-Fi 无线电可变成一款软件定义 LTE 手机。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
+        "owner": "User-fpj",
+        "name": "-NSFW-AI-Image-Video-Generator",
+        "stars": 1019,
+        "velocity": 1019,
+        "delta": null,
+        "age_days": 1.0,
+        "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore featur",
+        "new": true,
+        "variants": [
+          "nsfw ai image video generator",
+          "user-fpj nsfw ai image video generator"
+        ],
+        "zh_description": "2026 年 AI 伴侣、NSFW 聊天及 AI 图像与视频生成平台的评测和对比。探索相关功能。",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "jualatikah/rob",
+        "owner": "jualatikah",
+        "name": "rob",
+        "stars": 1383,
+        "velocity": 396,
+        "delta": 914,
+        "age_days": 3.5,
+        "description": "",
+        "new": true,
+        "variants": [
+          "rob",
+          "jualatikah rob"
+        ],
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "21ar/open-ui",
+        "owner": "21ar",
+        "name": "open-ui",
+        "stars": 4995,
+        "velocity": 858,
+        "delta": 199,
+        "age_days": 5.8,
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "new": false,
+        "zh_description": "精心整理的真实世界 UI 交互、动效模式与设计指南，面向设计师和开发者。",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      },
+      {
+        "repo": "saadkamal/opensky",
+        "owner": "saadkamal",
+        "name": "opensky",
+        "stars": 8895,
+        "velocity": 732,
+        "delta": 247,
+        "age_days": 12.2,
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
+        "new": false,
+        "zh_description": "适用于 macOS、Windows 和 Linux 的最佳开源 OpenAI Skydive 替代方案。通过语音或文本控制你的电脑，w",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "Revealer-team/Terminus",
+        "owner": "Revealer-team",
+        "name": "Terminus",
+        "stars": 781,
+        "velocity": 718,
+        "delta": 291,
+        "age_days": 1.1,
+        "description": "",
+        "new": true,
+        "variants": [
+          "terminus",
+          "revealer-team terminus",
+          "the terminus"
+        ],
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      },
+      {
+        "repo": "azakhary/humanoit",
+        "owner": "azakhary",
+        "name": "humanoit",
+        "stars": 8071,
+        "velocity": 707,
+        "delta": 148,
+        "age_days": 11.4,
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "new": false,
+        "zh_description": "开源 3D 角色编辑器，支持身体与面部雕刻、基于发缕的毛发梳理、服装设计及动画制作。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "ltx video 0 9 8 distilled",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #45"
+        ],
+        "examples": [
+          "ayushasdasd/ltx-video-0-9-8-13b-distilled (static, ♥19)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "ayushasdasd/ltx-video-0-9-8-13b-distilled (static, ♥19)"
+        ]
+      },
+      {
+        "term": "qwen image 21",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #46"
+        ],
+        "examples": [
+          "maltabarbearia1/qwen-image-21-studio (static, ♥18)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "maltabarbearia1/qwen-image-21-studio (static, ♥18)"
+        ]
+      },
+      {
+        "term": "catfish check",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #41"
+        ],
+        "examples": [
+          "gugugagaXsemicolon/Catfish-Check (static, ♥19)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "gugugagaXsemicolon/Catfish-Check (static, ♥19)"
+        ]
+      },
+      {
+        "term": "ai image video generators no filter",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout arezoumarita2-spec/ai-image-video-generators-no-filter ★2127 (784/day, +1298 in a day)"
+        ],
+        "examples": [
+          "arezoumarita2-spec/ai-image-video-generators-no-filter: Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full revie"
+        ],
+        "variants": [
+          "ai image video generators no filter",
+          "arezoumarita2-spec ai image video generators no filter"
+        ],
+        "posts": [],
+        "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "arezoumarita2-spec/ai-image-video-generators-no-filter: 对比 AI 图像和视频生成器的质量、一致性及单次生成成本。探索各类工具并阅读完整评测。"
+        ]
+      },
+      {
+        "term": "nsfw ai image video generator",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout User-fpj/-NSFW-AI-Image-Video-Generator ★1019 (1019/day)"
+        ],
+        "examples": [
+          "User-fpj/-NSFW-AI-Image-Video-Generator:  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore featur"
+        ],
+        "variants": [
+          "nsfw ai image video generator",
+          "user-fpj nsfw ai image video generator"
+        ],
+        "posts": [],
+        "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "User-fpj/-NSFW-AI-Image-Video-Generator: 2026 年 AI 伴侣、NSFW 聊天及 AI 图像与视频生成平台的评测和对比。探索相关功能。"
+        ]
+      },
+      {
+        "term": "rob",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout jualatikah/rob ★1383 (396/day, +914 in a day)"
+        ],
+        "examples": [
+          "jualatikah/rob: "
+        ],
+        "variants": [
+          "rob",
+          "jualatikah rob"
+        ],
+        "posts": [],
+        "repo": "jualatikah/rob",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "jualatikah/rob: "
+        ]
+      },
+      {
+        "term": "terminus",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout Revealer-team/Terminus ★781 (718/day, +291 in a day)"
+        ],
+        "examples": [
+          "Revealer-team/Terminus: "
+        ],
+        "variants": [
+          "terminus",
+          "revealer-team terminus",
+          "the terminus"
+        ],
+        "posts": [],
+        "repo": "Revealer-team/Terminus",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "Revealer-team/Terminus: "
+        ]
+      },
+      {
+        "term": "com.9owls",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 19 places (×19.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.9owls",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 19 places (×19.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "cloud.callshop",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 18 places (×18.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors cloud.callshop",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 18 places (×18.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "lostinspacexoxo multi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 18 places (×17.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "multi exchange",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 18 places (×17.8)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "spacexoxo",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 18 places (×16.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "lost",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 18 places (×15.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "app.apick card",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 13 places (×12.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "card",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 14 places (×8.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "multi",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 22 places (×6.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "app.adplug",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors app.adplug",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "dev.workers.pen",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors dev.workers.pen",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "actor.apify.rooted",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "actor.apify.rooted frog",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors actor.apify.rooted",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "com.liebreichsoftware",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.liebreichsoftware",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github rgb",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.catfish",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.catfishoteil",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.catfishoteil",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.geetesh",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-26_evening",
     "date": "2026-12-26",
     "slot": "evening",
