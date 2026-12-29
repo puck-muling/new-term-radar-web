@@ -1,5 +1,858 @@
 [
   {
+    "id": "2026-12-29_morning",
+    "date": "2026-12-29",
+    "slot": "morning",
+    "label": "2026-12-29 早场 (10:00)",
+    "breakouts": 15,
+    "new_breakouts": 2,
+    "leads": 30,
+    "max_velocity": 3290,
+    "max_velocity_repo": "walidboulanouar/freefall",
+    "repos": [
+      {
+        "repo": "walidboulanouar/freefall",
+        "owner": "walidboulanouar",
+        "name": "freefall",
+        "stars": 46327,
+        "velocity": 3290,
+        "delta": 484,
+        "age_days": 14.1,
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
+        "new": false,
+        "zh_description": "开源的 OpenAI Skydive 替代品，排名第一。只需开口，即可轻松操作。适用于 macOS 的语音与屏幕智能体，可搭配任何 mo",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "anthropics/rattle",
+        "owner": "anthropics",
+        "name": "rattle",
+        "stars": 34131,
+        "velocity": 2981,
+        "delta": 157,
+        "age_days": 11.5,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "the-shop/mitnc",
+        "owner": "the-shop",
+        "name": "mitnc",
+        "stars": 25850,
+        "velocity": 2714,
+        "delta": 145,
+        "age_days": 9.5,
+        "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI",
+        "new": false,
+        "zh_description": "MIT + No Capture License（MITNC-1.1）：基于 MIT 的宽松许可协议，但明确排除施加非对称 AI 限制的受控组织。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "fursonek/smooth",
+        "owner": "fursonek",
+        "name": "smooth",
+        "stars": 10725,
+        "velocity": 2586,
+        "delta": 912,
+        "age_days": 4.1,
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "new": false,
+        "zh_description": "一款使用 Rust 编写、面向 Windows 11 的任务栏、主页面板、开始菜单和窗口切换器",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "anomalyco/bloodshot",
+        "owner": "anomalyco",
+        "name": "bloodshot",
+        "stars": 5966,
+        "velocity": 1889,
+        "delta": 900,
+        "age_days": 3.2,
+        "description": "A code-first film studio written in Blood",
+        "new": false,
+        "zh_description": "一个用 Blood 编写的代码优先型电影工作室",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "yetone/alma",
+        "owner": "yetone",
+        "name": "alma",
+        "stars": 7705,
+        "velocity": 1683,
+        "delta": 244,
+        "age_days": 4.6,
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "new": false,
+        "zh_description": "herdr 的 AI 智能体运行框架及 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent",
+          "视觉/UI",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent",
+          "ui",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "context-dot-dev/blood-browser",
+        "owner": "context-dot-dev",
+        "name": "blood-browser",
+        "stars": 4300,
+        "velocity": 1369,
+        "delta": 542,
+        "age_days": 3.1,
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
+        "new": false,
+        "zh_description": "一个用 Blood 从零编写的无头浏览器，支持 HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
+        "owner": "User-fpj",
+        "name": "-NSFW-AI-Image-Video-Generator",
+        "stars": 2713,
+        "velocity": 1172,
+        "delta": 98,
+        "age_days": 2.3,
+        "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore featur",
+        "new": false,
+        "zh_description": "2026 年 AI 伴侣、NSFW 聊天及 AI 图像与视频生成平台的评测和对比。探索相关功能。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "jonathanmuller/NoModem",
+        "owner": "jonathanmuller",
+        "name": "NoModem",
+        "stars": 12246,
+        "velocity": 1045,
+        "delta": 93,
+        "age_days": 11.7,
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
+        "new": false,
+        "zh_description": "仅需 5 美元即可用 ESP32-S3 实现 LTE：无需调制解调器芯片，也无需 SIM 卡。通过 SoftSIM，Wi-Fi 无线电可变成一款软件定义 LTE 手机。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "Lavenderbytreat/Lossless-Scaling-Desktop",
+        "owner": "Lavenderbytreat",
+        "name": "Lossless-Scaling-Desktop",
+        "stars": 1043,
+        "velocity": 1043,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
+        "new": true,
+        "variants": [
+          "lossless scaling desktop",
+          "lavenderbytreat lossless scaling desktop"
+        ],
+        "zh_description": "Lossless Scaling 是一款功能全面的图像与视频无损缩放应用，支持多种格式。",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "21ar/open-ui",
+        "owner": "21ar",
+        "name": "open-ui",
+        "stars": 6103,
+        "velocity": 780,
+        "delta": 351,
+        "age_days": 7.8,
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "new": false,
+        "zh_description": "精心整理的真实世界 UI 交互、动效模式与设计指南，面向设计师和开发者。",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      },
+      {
+        "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+        "owner": "kesnsandi",
+        "name": "Uncensored-AI-Image-Video-Generator",
+        "stars": 3317,
+        "velocity": 248,
+        "delta": 774,
+        "age_days": 13.4,
+        "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short",
+        "new": false,
+        "zh_description": "面向成年人（18+）的无审查 AI 图片与视频生成器：设计逼真或动漫风格角色，随后生成照片和短视频",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      },
+      {
+        "repo": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+        "owner": "jasersandi",
+        "name": "AI-Girlfriend-Photo-Video-Generator",
+        "stars": 3271,
+        "velocity": 244,
+        "delta": 753,
+        "age_days": 13.4,
+        "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and s",
+        "new": false,
+        "zh_description": "AI 女友照片与视频生成器：创建专属 AI 女友或男友，进行聊天，并定制照片和视频",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "zhinea/tinydroid",
+        "owner": "zhinea",
+        "name": "tinydroid",
+        "stars": 684,
+        "velocity": 684,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, ",
+        "new": true,
+        "variants": [
+          "tinydroid",
+          "zhinea tinydroid"
+        ],
+        "zh_description": "仅需 50 MB 内存即可运行完整的 Android 模拟器。无需虚拟机，可在 Windows 上以单进程运行 Android 11 应用，",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "azakhary/humanoit",
+        "owner": "azakhary",
+        "name": "humanoit",
+        "stars": 8591,
+        "velocity": 641,
+        "delta": 201,
+        "age_days": 13.4,
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "new": false,
+        "zh_description": "开源 3D 角色编辑器，支持身体与面部雕刻、基于发缕的毛发梳理、服装设计及动画制作。",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "magi 2",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #22"
+        ],
+        "examples": [
+          "sand-ai/MAGI-2 (text-to-video, ♥240)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "sand-ai/MAGI-2 (text-to-video, ♥240)"
+        ]
+      },
+      {
+        "term": "ai voice isolator",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #49"
+        ],
+        "examples": [
+          "Nichoo5/AI-Voice-Isolator (gradio, ♥20)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "voice",
+        "one_click": null,
+        "zh_examples": [
+          "Nichoo5/AI-Voice-Isolator (gradio, ♥20)"
+        ]
+      },
+      {
+        "term": "simready glb viewer",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face Spaces: new at #45"
+        ],
+        "examples": [
+          "codepawl/simready-glb-viewer (static, ♥34)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "codepawl/simready-glb-viewer (static, ♥34)"
+        ]
+      },
+      {
+        "term": "lossless scaling desktop",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout Lavenderbytreat/Lossless-Scaling-Desktop ★1043 (1043/day)"
+        ],
+        "examples": [
+          "Lavenderbytreat/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
+        ],
+        "variants": [
+          "lossless scaling desktop",
+          "lavenderbytreat lossless scaling desktop"
+        ],
+        "posts": [],
+        "repo": "Lavenderbytreat/Lossless-Scaling-Desktop",
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "Lavenderbytreat/Lossless-Scaling-Desktop: Lossless Scaling 是一款功能全面的图像与视频无损缩放应用，支持多种格式。"
+        ]
+      },
+      {
+        "term": "tinydroid",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout zhinea/tinydroid ★684 (684/day)"
+        ],
+        "examples": [
+          "zhinea/tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, "
+        ],
+        "variants": [
+          "tinydroid",
+          "zhinea tinydroid"
+        ],
+        "posts": [],
+        "repo": "zhinea/tinydroid",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "zhinea/tinydroid: 仅需 50 MB 内存即可运行完整的 Android 模拟器。无需虚拟机，可在 Windows 上以单进程运行 Android 11 应用，"
+        ]
+      },
+      {
+        "term": "com.kagelogic",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 15 places (×15.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.kagelogic",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 15 places (×15.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "venture studio",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 14 places (×13.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "virile",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×11.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "virilepeak",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×11.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "r7lab",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×11.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "gjoris",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×11.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "app.classactionhero",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×10.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors app.classactionhero",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×10.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "travisjmurphy",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 11 places (×10.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "peak",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×10.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.northstar venture",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×10.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.northstar",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×9.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.drewwerd33",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 9 places (×9.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.drewwerd33",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 9 places (×9.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.onerooftools",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "travisjmurphy x402",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "garmin",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 22 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "oracle",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 16 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors fi.mcpapp",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "x402 base",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.open",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.4)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "xyz.quantumatlas",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors xyz.quantumatlas",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×5.3)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "actor.apify.fastdata",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×5.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-28_evening",
     "date": "2026-12-28",
     "slot": "evening",
