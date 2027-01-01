@@ -1,5 +1,908 @@
 [
   {
+    "id": "2027-01-01_morning",
+    "date": "2027-01-01",
+    "slot": "morning",
+    "label": "2027-01-01 早场 (10:00)",
+    "breakouts": 15,
+    "new_breakouts": 3,
+    "leads": 32,
+    "max_velocity": 2894,
+    "max_velocity_repo": "DeadInternetStudios/wet-pixels",
+    "repos": [
+      {
+        "repo": "DeadInternetStudios/wet-pixels",
+        "owner": "DeadInternetStudios",
+        "name": "wet-pixels",
+        "stars": 3936,
+        "velocity": 2894,
+        "delta": 1841,
+        "age_days": 1.4,
+        "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D li",
+        "new": false,
+        "zh_description": "像素画问题，圆满解决。支持动态光照。这是一套适用于任意游戏引擎的 AI 智能体技能与 Python 工具包，并配备实时 3D 光照",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent",
+          "ui"
+        ]
+      },
+      {
+        "repo": "the-shop/mitnc",
+        "owner": "the-shop",
+        "name": "mitnc",
+        "stars": 26676,
+        "velocity": 2130,
+        "delta": 294,
+        "age_days": 12.5,
+        "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI",
+        "new": false,
+        "zh_description": "MIT + No Capture License（MITNC-1.1）：基于 MIT 的宽松许可协议，但明确排除施加非对称 AI 限制的受控组织。",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui"
+        ]
+      },
+      {
+        "repo": "fursonek/smooth",
+        "owner": "fursonek",
+        "name": "smooth",
+        "stars": 14265,
+        "velocity": 1996,
+        "delta": 999,
+        "age_days": 7.1,
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "new": false,
+        "zh_description": "一款使用 Rust 编写、面向 Windows 11 的任务栏、主页面板、开始菜单和窗口切换器",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "视觉/UI",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "ui",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "anomalyco/bloodshot",
+        "owner": "anomalyco",
+        "name": "bloodshot",
+        "stars": 8514,
+        "velocity": 1383,
+        "delta": 742,
+        "age_days": 6.2,
+        "description": "A code-first film studio written in Blood",
+        "new": false,
+        "zh_description": "一个用 Blood 编写的代码优先型电影工作室",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent"
+        ]
+      },
+      {
+        "repo": "zhinea/tinydroid",
+        "owner": "zhinea",
+        "name": "tinydroid",
+        "stars": 4429,
+        "velocity": 1135,
+        "delta": 721,
+        "age_days": 3.9,
+        "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, ",
+        "new": false,
+        "zh_description": "仅需 50 MB 内存即可运行完整的 Android 模拟器。无需虚拟机，可在 Windows 上以单进程运行 Android 11 应用，",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "yetone/alma",
+        "owner": "yetone",
+        "name": "alma",
+        "stars": 8481,
+        "velocity": 1119,
+        "delta": 196,
+        "age_days": 7.6,
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "new": false,
+        "zh_description": "herdr 的 AI 智能体运行框架及 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android",
+        "tags": [
+          "全部",
+          "超高爆发",
+          "智能体/Agent",
+          "视觉/UI",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity",
+          "agent",
+          "ui",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "constantterm/gln",
+        "owner": "constantterm",
+        "name": "gln",
+        "stars": 2993,
+        "velocity": 1059,
+        "delta": 458,
+        "age_days": 2.8,
+        "description": "",
+        "new": false,
+        "zh_description": "暂无项目描述",
+        "tags": [
+          "全部",
+          "超高爆发"
+        ],
+        "tag_keys": [
+          "all",
+          "high_velocity"
+        ]
+      },
+      {
+        "repo": "everettjf/PocketNT",
+        "owner": "everettjf",
+        "name": "PocketNT",
+        "stars": 4371,
+        "velocity": 724,
+        "delta": 968,
+        "age_days": 6.0,
+        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translat",
+        "new": false,
+        "zh_description": "无需虚拟机即可在 Android 上运行 Windows 程序：ARM64 原生运行，x64 和 32 位 x86 则借助 Windows 自带的转译层",
+        "tags": [
+          "全部",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "context-dot-dev/blood-browser",
+        "owner": "context-dot-dev",
+        "name": "blood-browser",
+        "stars": 5936,
+        "velocity": 967,
+        "delta": 389,
+        "age_days": 6.1,
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
+        "new": false,
+        "zh_description": "一个用 Blood 从零编写的无头浏览器，支持 HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP",
+        "tags": [
+          "全部"
+        ],
+        "tag_keys": [
+          "all"
+        ]
+      },
+      {
+        "repo": "Spynovastaple/Lossless-Scaling-Desktop",
+        "owner": "Spynovastaple",
+        "name": "Lossless-Scaling-Desktop",
+        "stars": 1156,
+        "velocity": 886,
+        "delta": 2,
+        "age_days": 1.3,
+        "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
+        "new": false,
+        "zh_description": "Lossless Scaling 是一款功能全面的图像与视频无损缩放应用，支持多种格式。",
+        "tags": [
+          "全部",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "ui"
+        ]
+      },
+      {
+        "repo": "destacalestari56/wan-motion-review",
+        "owner": "destacalestari56",
+        "name": "wan-motion-review",
+        "stars": 882,
+        "velocity": 882,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+        "new": true,
+        "variants": [
+          "wan motion review",
+          "destacalestari56 wan motion review"
+        ],
+        "zh_description": "最佳免费 AI 图片与逼真视频生成工具：https://pornsamurai.com/",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "ui"
+        ]
+      },
+      {
+        "repo": "NarYuki/Droidmony",
+        "owner": "NarYuki",
+        "name": "Droidmony",
+        "stars": 3293,
+        "velocity": 879,
+        "delta": 574,
+        "age_days": 3.7,
+        "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+        "new": false,
+        "zh_description": "将 HarmonyOS 作为普通应用运行在 arm64 Android 手机上：无需虚拟机，无需 Root",
+        "tags": [
+          "全部",
+          "移动/系统"
+        ],
+        "tag_keys": [
+          "all",
+          "mobile"
+        ]
+      },
+      {
+        "repo": "indahcajames65/wan-video-cost-comparison",
+        "owner": "indahcajames65",
+        "name": "wan-video-cost-comparison",
+        "stars": 864,
+        "velocity": 864,
+        "delta": null,
+        "age_days": 1.0,
+        "description": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video",
+        "new": true,
+        "variants": [
+          "wan video cost comparison",
+          "indahcajames65 wan video cost comparison"
+        ],
+        "zh_description": "访问 https://aicompanionexplorer.com 探索 AI 视频工具及评测。比较 Wan 2.2 文生视频与图生视频功能",
+        "tags": [
+          "全部",
+          "今日新入榜",
+          "视觉/UI"
+        ],
+        "tag_keys": [
+          "all",
+          "new",
+          "ui"
+        ]
+      },
+      {
+        "repo": "andrew-babo/gflow4ai",
+        "owner": "andrew-babo",
+        "name": "gflow4ai",
+        "stars": 2159,
+        "velocity": 807,
+        "delta": 33,
+        "age_days": 2.7,
+        "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create ",
+        "new": false,
+        "zh_description": "GFlow for AI Agents——一款免费开源的 Windows 创作工作室，可让 Claude、ChatGPT、Cursor 或任意 MCP/REST 智能体进行创作",
+        "tags": [
+          "全部",
+          "智能体/Agent"
+        ],
+        "tag_keys": [
+          "all",
+          "agent"
+        ]
+      },
+      {
+        "repo": "xraymemory/shrooms.md",
+        "owner": "xraymemory",
+        "name": "shrooms.md",
+        "stars": 1080,
+        "velocity": 757,
+        "delta": null,
+        "age_days": 1.4,
+        "description": "LOG IN, TURN ON, FREAK OUT",
+        "new": true,
+        "variants": [
+          "shrooms md",
+          "xraymemory shrooms md",
+          "m shrooms md"
+        ],
+        "zh_description": "登录、开启、嗨翻全场",
+        "tags": [
+          "全部",
+          "今日新入榜"
+        ],
+        "tag_keys": [
+          "all",
+          "new"
+        ]
+      }
+    ],
+    "leads_data": [
+      {
+        "term": "agnes 3.1 flash",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #23"
+        ],
+        "examples": [
+          "Agnes-AI/Agnes-3.1-Flash (image-text-to-text, ♥195)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "Agnes-AI/Agnes-3.1-Flash (image-text-to-text, ♥195)"
+        ]
+      },
+      {
+        "term": "dreamlite2",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #42"
+        ],
+        "examples": [
+          "ByteDance/DreamLite2 (text-to-image, ♥117)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "ByteDance/DreamLite2 (text-to-image, ♥117)"
+        ]
+      },
+      {
+        "term": "agnes 3.1 pro",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #47"
+        ],
+        "examples": [
+          "Agnes-AI/Agnes-3.1-Pro (image-text-to-text, ♥107)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "image",
+        "one_click": null,
+        "zh_examples": [
+          "Agnes-AI/Agnes-3.1-Pro (image-text-to-text, ♥107)"
+        ]
+      },
+      {
+        "term": "river 1",
+        "kinds": [
+          "hf"
+        ],
+        "signals": [
+          "Hugging Face: new at #24"
+        ],
+        "examples": [
+          "riverai-org/River-1-Base (text-generation, ♥193)"
+        ],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "riverai-org/River-1-Base (text-generation, ♥193)"
+        ]
+      },
+      {
+        "term": "wan motion review",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout destacalestari56/wan-motion-review ★882 (882/day)"
+        ],
+        "examples": [
+          "destacalestari56/wan-motion-review: Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/"
+        ],
+        "variants": [
+          "wan motion review",
+          "destacalestari56 wan motion review"
+        ],
+        "posts": [],
+        "repo": "destacalestari56/wan-motion-review",
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "destacalestari56/wan-motion-review: 最佳免费 AI 图片与逼真视频生成工具：https://pornsamurai.com/"
+        ]
+      },
+      {
+        "term": "wan video cost comparison",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout indahcajames65/wan-video-cost-comparison ★864 (864/day)"
+        ],
+        "examples": [
+          "indahcajames65/wan-video-cost-comparison: Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video"
+        ],
+        "variants": [
+          "wan video cost comparison",
+          "indahcajames65 wan video cost comparison"
+        ],
+        "posts": [],
+        "repo": "indahcajames65/wan-video-cost-comparison",
+        "known": "",
+        "format": "video",
+        "one_click": null,
+        "zh_examples": [
+          "indahcajames65/wan-video-cost-comparison: 访问 https://aicompanionexplorer.com 探索 AI 视频工具及评测。比较 Wan 2.2 文生视频与图生视频功能"
+        ]
+      },
+      {
+        "term": "shrooms md",
+        "kinds": [
+          "breakout"
+        ],
+        "signals": [
+          "GitHub breakout xraymemory/shrooms.md ★1080 (757/day)"
+        ],
+        "examples": [
+          "xraymemory/shrooms.md: LOG IN, TURN ON, FREAK OUT"
+        ],
+        "variants": [
+          "shrooms md",
+          "xraymemory shrooms md",
+          "m shrooms md"
+        ],
+        "posts": [],
+        "repo": "xraymemory/shrooms.md",
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": [
+          "xraymemory/shrooms.md: 登录、开启、嗨翻全场"
+        ]
+      },
+      {
+        "term": "duongynhi000006",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 47 places (×46.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "duongynhi000006 tech",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 47 places (×46.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "com.agenthardwarestore",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 22 places (×22.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.agenthardwarestore",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 22 places (×22.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "tech",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 52 places (×14.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "manoel",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×9.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "manoelvictord",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×9.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "games",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×8.9)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "victor",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 10 places (×8.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.idarti",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.dylanpulver",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 8 places (×8.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "kai6iu",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 6 places (×6.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "garmin",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 12 places (×4.1)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "app.cranii",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors app.cranii",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.lewiszhoucc",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.lewis",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×4.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "zhou",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 4 places (×3.7)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.gewenbo01 debug",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×3.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.gewenbo01",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×3.6)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "super",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 5 places (×3.5)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors com.pclab",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "io.github.kai6iu",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "connectors io.github.kai6iu",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      },
+      {
+        "term": "bryant",
+        "kinds": [
+          "sitemap"
+        ],
+        "signals": [
+          "③ sitemaps: 3 places (×3.0)"
+        ],
+        "examples": [],
+        "variants": [],
+        "posts": [],
+        "known": "",
+        "format": "text",
+        "one_click": null,
+        "zh_examples": []
+      }
+    ]
+  },
+  {
     "id": "2026-12-31_evening",
     "date": "2026-12-31",
     "slot": "evening",
